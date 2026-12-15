@@ -23448,5 +23448,369 @@
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Directory Information"
+    },
+    {
+        "ciodId":"basic-film-session",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Session"
+    },
+    {
+        "ciodId":"basic-film-session",
+        "moduleId":"basic-film-session-presentation",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Session"
+    },
+    {
+        "ciodId":"basic-film-session",
+        "moduleId":"basic-film-session-relationship",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Session"
+    },
+    {
+        "ciodId":"basic-film-box",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Box"
+    },
+    {
+        "ciodId":"basic-film-box",
+        "moduleId":"basic-film-box-presentation",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Box"
+    },
+    {
+        "ciodId":"basic-film-box",
+        "moduleId":"basic-film-box-relationship",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Film Box"
+    },
+    {
+        "ciodId":"basic-image-box",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Image Box"
+    },
+    {
+        "ciodId":"basic-image-box",
+        "moduleId":"image-box-pixel-presentation",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Image Box"
+    },
+    {
+        "ciodId":"basic-annotation-box",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Annotation Box"
+    },
+    {
+        "ciodId":"basic-annotation-box",
+        "moduleId":"basic-annotation-presentation",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Basic Annotation Box"
+    },
+    {
+        "ciodId":"print-job",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Print Job"
+    },
+    {
+        "ciodId":"print-job",
+        "moduleId":"print-job",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Print Job"
+    },
+    {
+        "ciodId":"printer",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Printer"
+    },
+    {
+        "ciodId":"printer",
+        "moduleId":"printer",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Printer"
+    },
+    {
+        "ciodId":"storage-commitment",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Storage Commitment"
+    },
+    {
+        "ciodId":"storage-commitment",
+        "moduleId":"storage-commitment",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Storage Commitment"
+    },
+    {
+        "ciodId":"modality-performed-procedure-step",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Modality Performed Procedure Step"
+    },
+    {
+        "ciodId":"modality-performed-procedure-step",
+        "moduleId":"performed-procedure-step-relationship",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Modality Performed Procedure Step"
+    },
+    {
+        "ciodId":"modality-performed-procedure-step",
+        "moduleId":"performed-procedure-step-information",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Modality Performed Procedure Step"
+    },
+    {
+        "ciodId":"modality-performed-procedure-step",
+        "moduleId":"image-acquisition-results",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Modality Performed Procedure Step"
+    },
+    {
+        "ciodId":"modality-performed-procedure-step",
+        "moduleId":"billing-and-material-management-code",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Modality Performed Procedure Step"
+    },
+    {
+        "ciodId":"presentation-lut",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Presentation LUT"
+    },
+    {
+        "ciodId":"presentation-lut",
+        "moduleId":"presentation-lut",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Presentation LUT"
+    },
+    {
+        "ciodId":"printer-configuration",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Printer Configuration"
+    },
+    {
+        "ciodId":"printer-configuration",
+        "moduleId":"printer",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Printer Configuration"
+    },
+    {
+        "ciodId":"printer-configuration",
+        "moduleId":"printer-configuration",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Printer Configuration"
+    },
+    {
+        "ciodId":"instance-availability-notification",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Instance Availability Notification"
+    },
+    {
+        "ciodId":"instance-availability-notification",
+        "moduleId":"instance-availability-notification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Instance Availability Notification"
+    },
+    {
+        "ciodId":"media-creation-management",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Media Creation Management"
+    },
+    {
+        "ciodId":"media-creation-management",
+        "moduleId":"media-creation-management",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Media Creation Management"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"unified-procedure-step-relationship",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"unified-procedure-step-scheduled-procedure-information",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"unified-procedure-step-progress-information",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"unified-procedure-step-performed-procedure-information",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"patient-demographic",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"patient-medical",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"visit-identification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"visit-status",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"unified-procedure-step",
+        "moduleId":"visit-admission",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Unified Procedure Step"
+    },
+    {
+        "ciodId":"rt-conventional-machine-verification",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Conventional Machine Verification"
+    },
+    {
+        "ciodId":"rt-conventional-machine-verification",
+        "moduleId":"rt-general-machine-verification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Conventional Machine Verification"
+    },
+    {
+        "ciodId":"rt-conventional-machine-verification",
+        "moduleId":"rt-conventional-machine-verification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Conventional Machine Verification"
+    },
+    {
+        "ciodId":"rt-ion-machine-verification",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Ion Machine Verification"
+    },
+    {
+        "ciodId":"rt-ion-machine-verification",
+        "moduleId":"rt-general-machine-verification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Ion Machine Verification"
+    },
+    {
+        "ciodId":"rt-ion-machine-verification",
+        "moduleId":"rt-ion-machine-verification",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"RT Ion Machine Verification"
+    },
+    {
+        "ciodId":"display-system",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Display System"
+    },
+    {
+        "ciodId":"display-system",
+        "moduleId":"display-system",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Display System"
+    },
+    {
+        "ciodId":"display-system",
+        "moduleId":"target-luminance-characteristics",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Display System"
+    },
+    {
+        "ciodId":"display-system",
+        "moduleId":"qa-results",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Display System"
+    },
+    {
+        "ciodId":"inventory-creation",
+        "moduleId":"inventory-creation",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Inventory Creation"
+    },
+    {
+        "ciodId":"inventory-creation",
+        "moduleId":"sop-common",
+        "usage":null,
+        "conditionalStatement":null,
+        "informationEntity":"Inventory Creation"
     }
 ]

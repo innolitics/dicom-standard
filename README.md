@@ -48,6 +48,11 @@ The generated JSON files conform to these formatting rules:
 - JSON files representing objects are lists of dictionaries that each contain information relevant to the object.
 - JSON files containing relational data between objects contain "foreign keys" to the relevant objects. These field names end with `Id`, e.g. `ciodId` and `moduleId`.
 
+`ciods.json` lists every Information Object Definition the parser extracts. Its `iodType` field says which kind each entry is:
+
+- `"Composite"`: the composite IODs of PS3.3 Annex A, and the Basic Directory IOD of Annex F
+- `"Normalized"`: the non-retired normalized IODs of PS3.3 Annex B (e.g. Basic Film Session, Unified Procedure Step). PS3.3 defines no module usage for these, so their rows in `ciod_to_modules.json` have `"usage": null` and `"conditionalStatement": null`, and the `informationEntity` is the IOD name.
+
 Occasionally, files may deviate from this format when there is a very compelling reason. For example, `references.json` should be a list of reference objects where the href link is the `id` for each object. However, since almost every use case for `references.json` will use the href as a lookup, it makes more sense for the file to be set up as an object containing href to HTML pairs.
 
 Applications that use the JSON files from this repository may need to re-organize data. A separate script must be written to join data from multiple tables into one file or prune out unnecessary fields.

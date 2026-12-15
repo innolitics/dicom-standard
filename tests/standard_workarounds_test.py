@@ -2,9 +2,11 @@ import pytest
 import requests
 
 # from dicom_standard.extract_conf_profile_attributes import RETIREMENT_MISMATCH_ATTRIBUTES
+from dicom_standard.extract_ciod_module_tables import is_valid_ciod_table
 from dicom_standard.parse_lib import (
     NONSTANDARD_SECTION_IDS,
     SHORT_DICOM_URL_PREFIX,
+    all_tdivs_in_chapter,
     clean_html,
     parse_html_file,
 )
@@ -116,6 +118,15 @@ def get_table_title_from_id(standard, table_id):
 #     table = get_table_rows_from_ids(part04, ['table_B.5-1'], ['name', 'id', 'ciod'])
 #     row = next(row for row in table if 'Pseudo-color Softcopy Presentation State'.lower() in row['ciod'].lower())
 #     assert row['ciod'] != 'Pseudo-Color Softcopy Presentation State IOD', 'Row now contains correct capitalization'
+
+
+def test_every_non_retired_normalized_iod_has_a_modules_table(part03):
+    # Guards the Annex B parsing in extract_ciod_module_tables.py against layout changes in the standard
+    chapter = part03.find('a', {'id': 'chapter_B'}).find_parent('div', class_='chapter')
+    iod_titles = [h2.get_text().strip() for h2 in chapter.find_all('h2', class_='title')]
+    non_retired_iods = [title for title in iod_titles if not title.endswith('(Retired)')]
+    tables = [tdiv for tdiv in all_tdivs_in_chapter(part03, 'chapter_B') if is_valid_ciod_table(tdiv)]
+    assert len(tables) == len(non_retired_iods)
 
 
 def test_sect_tid_1004_invalid_url():

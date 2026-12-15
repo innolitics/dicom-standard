@@ -862,3 +862,62 @@ properties_snippet = '''
     </div>
 </div>
 '''
+
+normalized_iod_chapter = '''
+<div class="chapter">
+<div class="titlepage"><div><div><h1 class="title"><a id="chapter_B" shape="rect"></a>B Normalized Information Object Definitions (Normative)</h1></div></div></div>
+<div class="section">
+<div class="titlepage"><div><div><h2 class="title" style="clear: both"><a id="sect_B.7" shape="rect"></a>B.7 Basic Film Session IOD</h2></div></div></div>
+<div class="section">
+<div class="titlepage"><div><div><h3 class="title"><a id="sect_B.7.1" shape="rect"></a>B.7.1 IOD Description</h3></div></div></div>
+<p><a id="para_1" shape="rect"></a>The Basic Film Session IOD describes the presentation parameters.</p>
+</div>
+<div class="section">
+<div class="titlepage"><div><div><h3 class="title"><a id="sect_B.7.2" shape="rect"></a>B.7.2 IOD Modules</h3></div></div></div>
+<div class="table">
+<a id="table_B.7-1" shape="rect"></a>
+<p class="title"><strong>Table B.7-1. Basic Film Session IOD Modules</strong></p>
+<div class="table-contents">
+<table frame="box" rules="all">
+<thead><tr valign="top"><th>Module</th><th>Reference</th><th>Module Description</th></tr></thead>
+<tbody>
+<tr valign="top">
+<td align="left" colspan="1" rowspan="1"><p>SOP Common</p></td>
+<td align="left" colspan="1" rowspan="1"><p><a class="xref" href="#sect_C.12.1" shape="rect">C.12.1</a></p></td>
+<td align="left" colspan="1" rowspan="1"><p>Contains SOP Common information</p></td>
+</tr>
+<tr valign="top">
+<td align="left" colspan="1" rowspan="1"><p>Basic Film Session Presentation</p></td>
+<td align="left" colspan="1" rowspan="1"><p><a class="xref" href="#sect_C.13.1" shape="rect">C.13.1</a></p></td>
+<td align="left" colspan="1" rowspan="1"><p>Contains Film Session presentation information</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="titlepage"><div><div><h2 class="title" style="clear: both"><a id="sect_B.13" shape="rect"></a>B.13 Old Normalized IOD (Retired)</h2></div></div></div>
+<div class="section">
+<div class="titlepage"><div><div><h3 class="title"><a id="sect_B.13.1" shape="rect"></a>B.13.1 IOD Modules</h3></div></div></div>
+<div class="table">
+<a id="table_B.13-1" shape="rect"></a>
+<p class="title"><strong>Table B.13-1. Old Normalized IOD Modules</strong></p>
+<div class="table-contents">
+<table frame="box" rules="all">
+<thead><tr valign="top"><th>Module</th><th>Reference</th><th>Module Description</th></tr></thead>
+<tbody>
+<tr valign="top">
+<td align="left" colspan="1" rowspan="1"><p>SOP Common</p></td>
+<td align="left" colspan="1" rowspan="1"><p><a class="xref" href="#sect_C.12.1" shape="rect">C.12.1</a></p></td>
+<td align="left" colspan="1" rowspan="1"><p>Contains SOP Common information</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+'''

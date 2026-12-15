@@ -136,7 +136,8 @@ def test_vertical_samples_from_standard(ciods, modules, attributes):
         "name": "Ultrasound Multi-frame Image",
         "id": "ultrasound-multi-frame-image",
         "description": "<p>\nThe <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.7.html#sect_A.7\" target=\"_blank\">Ultrasound Multi-frame Image IOD</a> specifies a Multi-frame Image that has been created by an ultrasound imaging device.</p>",
-        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.7.4.html#table_A.7-1"
+        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.7.4.html#table_A.7-1",
+        "iodType": "Composite"
     }
     test_module = {
         "name": "Patient",
@@ -285,7 +286,8 @@ def test_trace_from_attribute_to_ciod(ciods, ciod_module_relationship, modules,
         "name": "Computed Radiography Image",
         "id": "computed-radiography-image",
         "description": "<p>\nThe <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.2.html#sect_A.2\" target=\"_blank\">Computed Radiography Image IOD</a> specifies an image that has been created by a computed radiography imaging device.</p>",
-        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.2.3.html#table_A.2-1"
+        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.2.3.html#table_A.2-1",
+        "iodType": "Composite"
     }
     assert attr in attributes
     assert module_attr[0] in module_attribute_relationship
@@ -374,6 +376,45 @@ def test_number_of_module_appearances(ciod_module_relationship, modules):
     all_module_appearances = [rel for rel in ciod_module_relationship
                               if rel['moduleId'] == module['id']]
     assert len(all_module_appearances) == 2
+
+
+@pytest.mark.endtoend
+def test_iod_types(ciods):
+    iod_types = Counter(d['iodType'] for d in ciods)
+    assert set(iod_types) <= {'Composite', 'Normalized', 'Information Model'}
+    assert iod_types['Normalized'] == 17
+
+
+@pytest.mark.endtoend
+def test_normalized_iod_vertical_sample(ciods, ciod_module_relationship):
+    ciod = {
+        "name": "Basic Film Session",
+        "id": "basic-film-session",
+        "description": "<p>\nThe Basic Film Session IOD describes the presentation parameters that are common for all the films of a film session (e.g., number of films, film destination).</p>",
+        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_B.7.2.html#table_B.7-1",
+        "iodType": "Normalized"
+    }
+    ciod_modules = [
+        {
+            "ciodId": "basic-film-session",
+            "moduleId": module_id,
+            "usage": None,
+            "conditionalStatement": None,
+            "informationEntity": "Basic Film Session"
+        }
+        for module_id in ['sop-common', 'basic-film-session-presentation', 'basic-film-session-relationship']
+    ]
+    assert ciod in ciods
+    assert [rel for rel in ciod_module_relationship if rel['ciodId'] == ciod['id']] == ciod_modules
+    ups_modules = [rel for rel in ciod_module_relationship if rel['ciodId'] == 'unified-procedure-step']
+    assert len(ups_modules) == 10
+
+
+@pytest.mark.endtoend
+def test_only_normalized_iods_have_no_usage(ciods, ciod_module_relationship):
+    iod_types = {d['id']: d['iodType'] for d in ciods}
+    for rel in ciod_module_relationship:
+        assert (rel['usage'] is None) == (iod_types[rel['ciodId']] == 'Normalized')
 
 
 @pytest.mark.endtoend
