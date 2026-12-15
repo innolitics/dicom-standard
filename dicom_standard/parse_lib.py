@@ -29,6 +29,7 @@ NONSTANDARD_SECTION_IDS = [
 ]
 ID_PATTERN = re.compile(r'\b(' + '|'.join(NONSTANDARD_SECTION_IDS) + r').+\b')
 SHORT_DICOM_URL_PREFIX = "http://dicom.nema.org/medical/dicom/current/output/chtml/part03/"
+DEFAULT_PART = 'part03'
 
 GenericTableType = Union[List[Dict[str, Any]], Dict[str, Any]]
 
@@ -88,11 +89,12 @@ def clean_table_name(name: str) -> str:
     return clean_title.strip()
 
 
-def clean_html(html: str) -> str:
+def clean_html(html: str, part: str = DEFAULT_PART) -> str:
     '''
     Removes unused attributes and empty tags from
     the HTML. Also updates relative resource URLs
-    to absolute URLs.
+    to absolute URLs, resolving same-page links
+    against the given part of the standard.
     '''
     parsed_html = BeautifulSoup(html, 'html.parser')
     top_level_tag = get_top_level_tag(parsed_html)
@@ -105,7 +107,7 @@ def clean_html(html: str) -> str:
             html_string = get_content_string(top_level_tag)
         else:
             html_string = str(top_level_tag)
-        return resolve_relative_resource_urls(html_string)
+        return resolve_relative_resource_urls(html_string, part)
 
 
 def get_content_string(tag: Tag) -> str:
@@ -138,11 +140,11 @@ def remove_empty_children(top_level_tag: Tag) -> None:
         anchor.decompose()
 
 
-def resolve_relative_resource_urls(html_string: str) -> str:
+def resolve_relative_resource_urls(html_string: str, part: str = DEFAULT_PART) -> str:
     html = BeautifulSoup(html_string, 'html.parser')
     anchors = html.find_all('a', href=True)
     for a in anchors:
-        update_anchor_href(a)
+        update_anchor_href(a, part)
     imgs = html.find_all("img", src=True)
     svg_objects = html.find_all("object", data=True, type="image/svg+xml")
     svgs_as_imgs = [convert_svg_obj_to_img(html, s) for s in svg_objects]
@@ -154,9 +156,9 @@ def resolve_relative_resource_urls(html_string: str) -> str:
     return str(html)
 
 
-def update_anchor_href(anchor: Tag) -> None:
+def update_anchor_href(anchor: Tag, part: str = DEFAULT_PART) -> None:
     if not has_protocol_prefix(anchor, 'href'):
-        anchor['href'] = resolve_href_url(anchor['href'])
+        anchor['href'] = resolve_href_url(anchor['href'], part)
         anchor['target'] = '_blank'
 
 
@@ -175,20 +177,20 @@ def has_protocol_prefix(resource: Tag, url_attribute: str) -> bool:
     return bool(re.match(r'(http)|(ftp)', resource[url_attribute]))
 
 
-def resolve_href_url(href: str) -> str:
+def resolve_href_url(href: str, part: str = DEFAULT_PART) -> str:
     if re.match(r'(.*sect_.*)|(.*chapter.*)', href):
-        return BASE_SHORT_DICOM_SECTION_URL + get_short_html_location(href)
+        return BASE_SHORT_DICOM_SECTION_URL + get_short_html_location(href, part)
     else:
-        return BASE_DICOM_URL + get_long_html_location(href)
+        return BASE_DICOM_URL + get_long_html_location(href, part)
 
 
-def get_short_html_location(reference_link: str) -> str:
+def get_short_html_location(reference_link: str, part: str = DEFAULT_PART) -> str:
     '''
     For a given relative URL, generate the link to the short HTML version
     of the DICOM standard.
     '''
     standard_page, section_id = reference_link.split('#')
-    chapter_with_extension = 'part03.html' if standard_page == '' else standard_page
+    chapter_with_extension = f'{part}.html' if standard_page == '' else standard_page
     chapter, _ = chapter_with_extension.split('.html')
     return chapter + '/' + get_standard_page(section_id) + '.html#' + section_id
 
@@ -220,9 +222,9 @@ def get_standard_page(sect_id: str) -> str:
         return sect_id
 
 
-def get_long_html_location(reference_link: str) -> str:
+def get_long_html_location(reference_link: str, part: str = DEFAULT_PART) -> str:
     standard_page, section_id = reference_link.split('#')
-    chapter_with_extension = 'part03.html' if standard_page == '' else standard_page
+    chapter_with_extension = f'{part}.html' if standard_page == '' else standard_page
     return chapter_with_extension + '#' + section_id
 
 

@@ -26,7 +26,7 @@
     {
         "name":"Content Item",
         "id":"content-item",
-        "description":"<p>\nA Content Item is a flexible means of encoding attribute identifiers and attribute values using the Code Sequence Macro (see <span href=\"#chapter_8\">This macro </span>) for coded terminology defined by a coding scheme. The Content Item provides a name-value pair, i.e., a Concept Name, encoded as a Code Sequence, and a Concept Value. The Concept Value may be encoded by any of a set of generic Attributes, as specified by a Value Type, including text, personal name, numeric, and coded concept (Code Sequence) values.</p>",
+        "description":"<p>\nA Content Item is a flexible means of encoding attribute identifiers and attribute values using the Code Sequence Macro (see <span href=\"#chapter_8\">This macro </span>) for coded terminology defined by a Coding Scheme. The Content Item provides a name-value pair, i.e., a Concept Name, encoded as a Code Sequence, and a Concept Value. The Concept Value may be encoded by any of a set of generic Attributes, as specified by a Value Type, including text, personal name, numeric, and coded concept (Code Sequence) Values.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.2.html#table_10-2"
     },
     {
@@ -62,31 +62,31 @@
     {
         "name":"General Anatomy Mandatory",
         "id":"general-anatomy-mandatory",
-        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-6\" target=\"_blank\">Table\u00a010-6</a>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7\" target=\"_blank\">Table\u00a010-7</a> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218) Attribute. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
+        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-6\" target=\"_blank\">Table\u00a010-6</a>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7\" target=\"_blank\">Table\u00a010-7</a> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218). <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.5.html#table_10-5"
     },
     {
         "name":"General Anatomy Required",
         "id":"general-anatomy-required",
-        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7\" target=\"_blank\">Table\u00a010-7</a> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218) Attribute. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
+        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7\" target=\"_blank\">Table\u00a010-7</a> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218). <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.5.html#table_10-6"
     },
     {
         "name":"General Anatomy Optional",
         "id":"general-anatomy-optional",
-        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218) Attribute. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
+        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-7b\" target=\"_blank\">Table\u00a010-7b</a> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218). <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.5.html#table_10-7"
     },
     {
         "name":"Multiple Site General Anatomy Optional",
         "id":"multiple-site-general-anatomy-optional",
-        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <span href=\"#table_10-7b\">This macro </span> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218) Attribute. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
+        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <span href=\"#table_10-7b\">This macro </span> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218). <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_10-8\" target=\"_blank\">Table\u00a010-8</a> describe the Attributes for the coding of the principal structure only.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.5.html#table_10-7b"
     },
     {
         "name":"Primary Anatomic Structure",
         "id":"primary-anatomic-structure",
-        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <span href=\"#table_10-7b\">This macro </span> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218) Attribute. <span href=\"#table_10-8\">This macro </span> describe the Attributes for the coding of the principal structure only.</p>",
+        "description":"<p>\n<span href=\"#table_10-5\">This macro </span>, <span href=\"#table_10-6\">This macro </span>, <span href=\"#table_10-7\">This macro </span> and <span href=\"#table_10-7b\">This macro </span> specify the Attributes for identifying the general region of the Patient anatomy examined using coded terminology, as well as the principal structure(s) within that region that is the target of the current SOP Instance. The only differences between the Macros are the Type and Number of Items of the Anatomic Region Sequence (0008,2218). <span href=\"#table_10-8\">This macro </span> describe the Attributes for the coding of the principal structure only.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.5.html#table_10-8"
     },
     {
@@ -150,7 +150,7 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.12.html#table_10-15"
     },
     {
-        "name":"Patient Orientation And Equipment Relationship",
+        "name":"Patient Orientation and Equipment Relationship",
         "id":"patient-orientation-and-equipment-relationship",
         "description":"<p>\n<span href=\"#table_10-15\">This macro </span> specifies the Attributes of the Patient Orientation Macro, which describe the Patient Orientation related to gravity and equipment.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.12.html#table_10-15a"
@@ -182,13 +182,13 @@
     {
         "name":"Selector Attribute",
         "id":"selector-attribute",
-        "description":"<p>\n<span href=\"#table_10-20\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.17.html#sect_10.17\" target=\"_blank\">Selector Attribute Macro</a>, which identify either a particular value of an Attribute, all values of an Attribute, a specific Item in a Sequence, or all Items in a Sequence. The Attribute or Item may be nested within one or more Sequences, and/or a Private Attribute.</p>",
+        "description":"<p>\n<span href=\"#table_10-20\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.17.html#sect_10.17\" target=\"_blank\">Selector Attribute Macro</a>, which identify either a particular Value of an Attribute, all Values of an Attribute, a specific Item in a Sequence, or all Items in a Sequence. The Attribute or Item may be nested within one or more Sequences, and/or a Private Attribute.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.17.html#table_10-20"
     },
     {
         "name":"Extended Selector Attribute",
         "id":"extended-selector-attribute",
-        "description":"<p>\n<span href=\"#table_10-20\">This macro </span> specifies the Attributes of the <span href=\"#sect_10.17\">This macro </span>, which identify either a particular value of an Attribute, all values of an Attribute, a specific Item in a Sequence, or all Items in a Sequence. The Attribute or Item may be nested within one or more Sequences, and/or a Private Attribute.</p>",
+        "description":"<p>\n<span href=\"#table_10-20\">This macro </span> specifies the Attributes of the <span href=\"#sect_10.17\">This macro </span>, which identify either a particular Value of an Attribute, all Values of an Attribute, a specific Item in a Sequence, or all Items in a Sequence. The Attribute or Item may be nested within one or more Sequences, and/or a Private Attribute.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.17.html#table_10-20a"
     },
     {
@@ -222,12 +222,6 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.22.html#table_10-26"
     },
     {
-        "name":"RT Equipment Correlation",
-        "id":"rt-equipment-correlation",
-        "description":"<p>\n<strong>Table\u00a010-27.\u00a0RT Equipment Correlation Macro Attributes</strong>\n</p>",
-        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.23.html#table_10-27"
-    },
-    {
         "name":"Device Motion Control",
         "id":"device-motion-control",
         "description":"<p>\n<span href=\"#table_10-28\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.24.html#sect_10.24\" target=\"_blank\">Device Motion Control Macro</a>, which describe requirements on performing the movement of a device from an actual to a desired position.</p>",
@@ -236,13 +230,13 @@
     {
         "name":"Attribute Value Constraint",
         "id":"attribute-value-constraint",
-        "description":"<p>\n<span href=\"#table_10.25-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.25.html#sect_10.25\" target=\"_blank\">Attribute Value Constraint Macro</a>, which allows an Attribute to be identified and to have constraints placed on acceptable values for that Attribute. An Attribute being constrained is referred to in the Macro as a Selector Attribute.</p>",
+        "description":"<p>\n<span href=\"#table_10.25-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.25.html#sect_10.25\" target=\"_blank\">Attribute Value Constraint Macro</a>, which allows an Attribute to be identified and to have constraints placed on acceptable Values for that Attribute. An Attribute being constrained is referred to in the Macro as a Selector Attribute.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.25.html#table_10.25-1"
     },
     {
         "name":"Attribute Value",
         "id":"attribute-value",
-        "description":"<p>\n<span href=\"#table_10.26-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.26.html#sect_10.26\" target=\"_blank\">Attribute Value Macro</a>, which includes an Attribute to store a value of a specified VR.</p>",
+        "description":"<p>\n<span href=\"#table_10.26-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.26.html#sect_10.26\" target=\"_blank\">Attribute Value Macro</a>, which includes an Attribute to store a Value of a specified VR.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.26.html#table_10.26-1"
     },
     {
@@ -362,7 +356,7 @@
     {
         "name":"Display Shutter",
         "id":"display-shutter",
-        "description":"<p>\nThe Display shutter is a geometric mask consisting of one or more combined shapes that may be applied on the image for presentation purposes in order to neutralize the display of any of the pixels located outside of the shutter shape. Geometry of the shutter is specified with respect to a row and column coordinate system where the origin is the upper left hand pixel. This origin is specified by the values 1,1 for row/column. A row coordinate represents a row spacing (vertical) and a column coordinate represents a column spacing (horizontal). Up to three different shutter shapes may be used and superimposed.</p>",
+        "description":"<p>\nThe Display shutter is a geometric mask consisting of one or more combined shapes that may be applied on the image for presentation purposes in order to neutralize the display of any of the pixels located outside of the shutter shape. Geometry of the shutter is specified with respect to a row and column coordinate system where the origin is the upper left hand pixel. This origin is specified by the Values 1,1 for row/column. A row coordinate represents a row spacing (vertical) and a column coordinate represents a column spacing (horizontal). Up to three different shutter shapes may be used and superimposed.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.11.html#table_C.7-17a"
     },
     {
@@ -554,19 +548,19 @@
     {
         "name":"Frame Usefulness",
         "id":"frame-usefulness",
-        "description":"<p>\n<span href=\"#table_C.7.6.16.2.27-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.27\" target=\"_blank\">Frame Usefulness Macro</a>, which is used as a Functional Group Macro, related to the clinical usefulness of the current frame.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16.2.27-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.27\" target=\"_blank\">Frame Usefulness Macro</a>, which is used as a Functional Group Macro, related to the clinical usefulness of the current Frame.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#table_C.7.6.16.2.27-1"
     },
     {
         "name":"Camera Position",
         "id":"camera-position",
-        "description":"<p>\n<span href=\"#table_C.7.6.16.2.28-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.28\" target=\"_blank\">Camera Position Macro</a>, which is used as a Functional Group Macro, related to the position of the camera or the acquisition device for the current frame, with regards to the patient.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16.2.28-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.28\" target=\"_blank\">Camera Position Macro</a>, which is used as a Functional Group Macro, related to the position of the camera or the acquisition device for the current Frame, with regards to the patient.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#table_C.7.6.16.2.28-1"
     },
     {
         "name":"Time of Frame",
         "id":"time-of-frame",
-        "description":"<p>\n<span href=\"#table_C.7.6.16.2.29-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.29\" target=\"_blank\">Time of Frame Macro</a>, which is used as a Functional Group Macro, related to the time of frame.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16.2.29-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#sect_C.7.6.16.2.29\" target=\"_blank\">Time of Frame Macro</a>, which is used as a Functional Group Macro, related to the time of Frame.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.2.html#table_C.7.6.16.2.29-1"
     },
     {
@@ -650,7 +644,7 @@
     {
         "name":"Specimen Reference",
         "id":"specimen-reference",
-        "description":"<p>\n<span href=\"#table_C.8.12.6.3-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.12.6.3.html#sect_C.8.12.6.3\" target=\"_blank\">Specimen Reference Macro</a>. This allows association of the frame with specific specimens imaged on the same slide (e.g., tissue micro-arrays).</p>",
+        "description":"<p>\n<span href=\"#table_C.8.12.6.3-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.12.6.3.html#sect_C.8.12.6.3\" target=\"_blank\">Specimen Reference Macro</a>. This allows association of the Frame with specific specimens imaged on the same slide (e.g., tissue micro-arrays).</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.12.6.3.html#table_C.8.12.6.3-1"
     },
     {
@@ -858,6 +852,18 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.13.html#table_C.8.15.3.13-1"
     },
     {
+        "name":"RT Cone-Beam Imaging",
+        "id":"rt-cone-beam-imaging",
+        "description":"<p>\n<span href=\"#table_C.8.15.3.14-1\">This macro </span> specifies the Attributes of the RT Cone-Beam Imaging Macro, which is used as a Functional Group Macro.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.14.html#table_C.8.15.3.14-1"
+    },
+    {
+        "name":"Metal Artifact Reduction",
+        "id":"metal-artifact-reduction",
+        "description":"<p>\n<span href=\"#table_C.8.15.3.15-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.15.html#sect_C.8.15.3.15\" target=\"_blank\">Metal Artifact Reduction Macro</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.15.html#table_C.8.15.3.15-1"
+    },
+    {
         "name":"Common CT/MR and Photoacoustic Image Description",
         "id":"common-ct-mr-and-photoacoustic-image-description",
         "description":"<p>\n<span href=\"#table_C.8-131\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.16.2.html#sect_C.8.16.2\" target=\"_blank\">Common CT/MR and Photoacoustic Image Description Macro</a>.</p>",
@@ -872,7 +878,7 @@
     {
         "name":"Ophthalmic Frame Location",
         "id":"ophthalmic-frame-location",
-        "description":"<p>\n<span href=\"#table_C.8.17.10-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.17.10.html#sect_C.8.17.10.1\" target=\"_blank\">Ophthalmic Frame Location Macro</a>. This is used to provide a frame location relative to one or more referenced images. This Macro describes a frame perpendicular or parallel to the reference image; it describes column locations for frames that are scanned either uniformly along a line segment, or with a non-uniform spacing along any trajectory in the reference image.</p>",
+        "description":"<p>\n<span href=\"#table_C.8.17.10-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.17.10.html#sect_C.8.17.10.1\" target=\"_blank\">Ophthalmic Frame Location Macro</a>. This is used to provide a Frame location relative to one or more referenced images. This Macro describes a Frame perpendicular or parallel to the reference image; it describes column locations for Frames that are scanned either uniformly along a line segment, or with a non-uniform spacing along any trajectory in the reference image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.17.10.html#table_C.8.17.10-1"
     },
     {
@@ -1244,7 +1250,7 @@
     {
         "name":"Photoacoustic Excitation Characteristics",
         "id":"photoacoustic-excitation-characteristics",
-        "description":"<p>\n<span href=\"#table_C.8.34.5.1-1\">This macro </span> are Photoacoustic excitation attributes that are recorded during Photoacoustic frame acquisition and may vary across frames.</p>",
+        "description":"<p>\n<span href=\"#table_C.8.34.5.1-1\">This macro </span> are Photoacoustic excitation attributes that are recorded during Photoacoustic Frame acquisition and may vary across Frames.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.34.5.html#table_C.8.34.5.1-1"
     },
     {
@@ -1298,7 +1304,7 @@
     {
         "name":"Waveform Filter Lookup Table",
         "id":"waveform-filter-lookup-table",
-        "description":"<p>\nThis Macro contains attributes of a Waveform Filter Lookup Table.</p>",
+        "description":"<p>\nThis Macro contains Attributes of a Waveform Filter Lookup Table.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.10.13.html#table_C.10.13-1"
     },
     {
@@ -1376,7 +1382,7 @@
     {
         "name":"Numeric Measurement",
         "id":"numeric-measurement",
-        "description":"<p>\n<span href=\"#table_C.18.1-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.html#sect_C.18.1\" target=\"_blank\">Numeric Measurement Macro</a>, which convey a NUM (numeric measurement) value.</p>",
+        "description":"<p>\n<span href=\"#table_C.18.1-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.html#sect_C.18.1\" target=\"_blank\">Numeric Measurement Macro</a>, which convey a NUM (numeric measurement) Value.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.html#table_C.18.1-1"
     },
     {
@@ -1406,7 +1412,7 @@
     {
         "name":"Spatial Coordinates",
         "id":"spatial-coordinates",
-        "description":"<p>\n<span href=\"#table_C.18.6-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#sect_C.18.6\" target=\"_blank\">Spatial Coordinates Macro</a>, which convey Spatial Coordinates in an SCOORD Content Item. An SCOORD Content Item shall always be the Source Content Item of one or more SELECTED FROM Relationships with IMAGE Target Content Items. Each IMAGE Target Content Item shall contain a reference to one single-frame or multi-frame Image.</p>",
+        "description":"<p>\n<span href=\"#table_C.18.6-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#sect_C.18.6\" target=\"_blank\">Spatial Coordinates Macro</a>, which convey Spatial Coordinates in an SCOORD Content Item. An SCOORD Content Item shall always be the Source Content Item of one or more SELECTED FROM Relationships with IMAGE Target Content Items. Each IMAGE Target Content Item shall contain a reference to one single-frame or Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#table_C.18.6-1"
     },
     {
@@ -1670,7 +1676,7 @@
     {
         "name":"RT Beam Limiting Device Opening Sequence",
         "id":"rt-beam-limiting-device-opening-sequence",
-        "description":"<p>\nThis Macro defines the opening created by RT Beam Limiting Devices for a specific frame.</p>",
+        "description":"<p>\nThis Macro defines the opening created by RT Beam Limiting Devices for a specific Frame.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.2.21.html#table_C.36.2.2.21-1"
     },
     {
@@ -1678,6 +1684,12 @@
         "id":"patient-position-acquisition-device",
         "description":"<p>\nThe Patient Position Acquisition Device Macro contains all parameters that describe a device to acquire artifacts to detect the patient position.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.2.22.html#table_C.36.2.2.22-1"
+    },
+    {
+        "name":"RT Salvage Session Beam",
+        "id":"rt-salvage-session-beam",
+        "description":"<p>\n<strong>Table\u00a0C.36.2.2.23-1.\u00a0RT Salvage Session Beam Macro Attributes</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.2.23.html#table_C.36.2.2.23-1"
     },
     {
         "name":"RT Patient Position Scope",
@@ -1696,6 +1708,12 @@
         "id":"rt-patient-position-scope-with-legacy-support",
         "description":"<p>\nThe RT Patient Position Scope With Legacy Support Macro defines the RT Radiation Set, RT Radiation Instances, Treatment Position Groups or RT Plan Instances to which a set of positioning parameters apply.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.3.3.html#table_C.36.2.3.3-1"
+    },
+    {
+        "name":"RT Patient Treatment Preparation",
+        "id":"rt-patient-treatment-preparation",
+        "description":"<p>\n<strong>Table\u00a0C.36.2.3.4-1.\u00a0RT Patient Treatment Preparation Macro Attributes</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.3.4.html#table_C.36.2.3.4-1"
     },
     {
         "name":"RT Projection Imaging Request Geometry",
@@ -1724,8 +1742,14 @@
     {
         "name":"3D RT Cone-Beam Imaging Geometry",
         "id":"3d-rt-cone-beam-imaging-geometry",
-        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macro describes the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
+        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macros describe the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.5.html#table_C.36.2.4.5-1"
+    },
+    {
+        "name":"3D RT Cone-Beam Imaging Geometry Optional",
+        "id":"3d-rt-cone-beam-imaging-geometry-optional",
+        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macros describe the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.5.html#table_C.36.2.4.5-2"
     },
     {
         "name":"KV Radiation Image Acquisition Parameters",
@@ -1742,7 +1766,7 @@
     {
         "name":"RT Image Frame General Content",
         "id":"rt-image-frame-general-content",
-        "description":"<p>\nThe RT Image Frame General Content Macro contains information about the geometric and dosimetric context of a frame reconstructed for use in or acquired during Radiotherapy treatment sessions.</p>",
+        "description":"<p>\nThe RT Image Frame General Content Macro contains information about the geometric and dosimetric context of a Frame reconstructed for use in or acquired during Radiotherapy treatment sessions.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.8.html#table_C.36.2.4.8-1"
     },
     {
@@ -1760,13 +1784,25 @@
     {
         "name":"RT Image Frame Context",
         "id":"rt-image-frame-context",
-        "description":"<p>\nThe RT Image Frame Context Macro contains information about the context of a frame constructed for use in, or acquired during, Radiotherapy treatment sessions.</p>",
+        "description":"<p>\nThe RT Image Frame Context Macro contains information about the context of a Frame constructed for use in, or acquired during, Radiotherapy treatment sessions.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.11.html#table_C.36.2.4.11-1"
+    },
+    {
+        "name":"RT Equipment Mapping and Plan Reference",
+        "id":"rt-equipment-mapping-and-plan-reference",
+        "description":"<p>\nThe RT Equipment Mapping and Plan Reference Macro allows to specify the geometric relationship of the imaging acquisition device and/or patient position to an RT Treatment Delivery Device.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.12.html#table_C.36.2.4.12-1"
+    },
+    {
+        "name":"RT Dose Calculation Model",
+        "id":"rt-dose-calculation-model",
+        "description":"<p>\nThe RT Dose Calculation Model Macro describes the algorithm and parameters used for calculating a dose distribution.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.5.html#table_C.36.2.5.1-1"
     },
     {
         "name":"Scope of Inventory",
         "id":"scope-of-inventory",
-        "description":"<p>\n<span href=\"#table_C.38.2-1\">This macro </span> specifies the Key Attribute valuesthat select the Studies included in the Inventory, i.e., the Scope of Inventory.</p>",
+        "description":"<p>\n<span href=\"#table_C.38.2-1\">This macro </span> specifies the Key Attribute Valuesthat select the Studies included in the Inventory, i.e., the Scope of Inventory.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.38.2.html#table_C.38.2-1"
     },
     {
@@ -1786,5 +1822,17 @@
         "id":"access-end-points",
         "description":"<p>\n<span href=\"#table_C.38.2-4\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.38.2.4.html#sect_C.38.2.4\" target=\"_blank\">Access End Points Macro</a>, which describe the available network access protocol end point(s), i.e., network addresses, for referenced SOP Instances.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.38.2.4.html#table_C.38.2-4"
+    },
+    {
+        "name":"Montage Channel",
+        "id":"montage-channel",
+        "description":"<p>\nThis Macro consists of Attributes describing a single channel of a waveform montage.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.7.html#table_C.39.7-1"
+    },
+    {
+        "name":"Temporal Range",
+        "id":"temporal-range",
+        "description":"<p>\nThis macro contains Attributes that define one or more points in time or time ranges in waveforms or dedicated channels of those waveforms. The waveforms and channels are selected in the enclosing data set.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.8.html#table_C.39.8-1"
     }
 ]

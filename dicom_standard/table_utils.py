@@ -51,8 +51,8 @@ def tables_to_json(
     return list(map(get_table_with_metadata, zip(table_dicts, tdivs)))
 
 
-def get_short_standard_link(tdiv: Tag) -> str:
-    return pl.SHORT_DICOM_URL_PREFIX + pl.table_parent_page(tdiv) + '.html#' + pr.table_id(tdiv)
+def get_short_standard_link(tdiv: Tag, part: str = pl.DEFAULT_PART) -> str:
+    return pl.BASE_SHORT_DICOM_SECTION_URL + part + '/' + pl.table_parent_page(tdiv) + '.html#' + pr.table_id(tdiv)
 
 
 def get_table_description(tdiv: Tag) -> Optional[Tag]:

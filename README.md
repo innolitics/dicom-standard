@@ -16,7 +16,9 @@ and machine-friendly JSON files. The purpose of these JSON files is twofold:
 The finalized JSON output of this program is in the `standard` directory at the
 top level of this project.
 
-A GitHub Actions [workflow][workflow_link] regenerates the JSON files using the most current web version of the DICOM Standard at the beginning of each month. If there are any changes, the updated files are automatically pushed to `master`.
+A GitHub Actions [workflow][workflow_link] regenerates the JSON files using the most current web version of the DICOM Standard at the beginning of each month. If there are any changes and the test suite passes, the workflow opens a pull request with the updated JSON files and source HTML, named after the revision of the standard (e.g. `Update standard to rev2026e`). A maintainer reviews and merges it; nothing is pushed to `master` directly.
+
+The workflow needs the repository setting *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests* to be enabled; without it the final step fails.
 
 [nema]: http://dicom.nema.org/
 [workflow_link]: https://github.com/innolitics/dicom-standard/actions?query=workflow%3Aupdate-standard
@@ -45,6 +47,25 @@ The generated JSON files conform to these formatting rules:
 
 - JSON files representing objects are lists of dictionaries that each contain information relevant to the object.
 - JSON files containing relational data between objects contain "foreign keys" to the relevant objects. These field names end with `Id`, e.g. `ciodId` and `moduleId`.
+
+`ciods.json` lists every Information Object Definition the parser extracts. Its `iodType` field says which kind each entry is:
+
+- `"Composite"`: the composite IODs of PS3.3 Annex A, and the Basic Directory IOD of Annex F
+- `"Normalized"`: the non-retired normalized IODs of PS3.3 Annex B (e.g. Basic Film Session, Unified Procedure Step). PS3.3 defines no module usage for these, so their rows in `ciod_to_modules.json` have `"usage": null` and `"conditionalStatement": null`, and the `informationEntity` is the IOD name.
+- `"Information Model"`: the non-retired information models of PS3.4 used by C-FIND, C-MOVE and C-GET (e.g. Modality Worklist Information Model, Study Root Query/Retrieve Information Model). Their names keep the "Information Model" suffix, so they don't clash with IODs of the same base name. They have no rows in `ciod_to_modules.json`; their key attributes are in `information_model_to_attributes.json` instead.
+
+Each row of `information_model_to_attributes.json` is one key attribute of an information model:
+
+- `ciodId`: the information model's `id` in `ciods.json`
+- `path`: the attribute's position in the model, in the same format as `module_to_attributes.json` (Sequence nesting and expanded "Include Table" macros), ending in an `id` from `attributes.json`
+- `tag`: the attribute tag
+- `level`: the Query/Retrieve level (e.g. `"Study"`), or `null` if the model has no levels
+- `module`: the module the attribute is grouped under in the table, or `null` if the table has no module groups
+- `matchingKeyType`, `returnKeyType`: the key types (e.g. `"R"`, `"1C"`), or `null` if the table has no such column. Query/Retrieve level tables have a single key type, given as `matchingKeyType`. Any condition attached to a key type is added to the `description`.
+- `description`: the remark from the table, or `null`
+- `linkToStandard`: the table that defines the attribute (for attributes from an included macro, the macro table)
+
+Rows without a tag, such as "All other Attributes of the ... Sequence", are not attributes; their text is added to the description of the Sequence they belong to.
 
 Occasionally, files may deviate from this format when there is a very compelling reason. For example, `references.json` should be a list of reference objects where the href link is the `id` for each object. However, since almost every use case for `references.json` will use the href as a lookup, it makes more sense for the file to be set up as an object containing href to HTML pairs.
 
@@ -124,7 +145,13 @@ Then copy the output to the `standard/` directory:
 ```shell
     $ cp dist/* ../standard/
 ```
-To download an older version of the DICOM Standard, run
+`make updatestandard` downloads `VERSION=current` by default. NEMA publishes the newest
+revision only under `current` (its own URL, e.g. `/2026e/`, may not exist yet), so check which
+revision you downloaded with
+```shell
+    $ grep -o -m1 'DICOM PS3.3 20[0-9][0-9][a-z]' standard/part03.html
+```
+To download a specific, older version of the DICOM Standard, run
 ```shell
     $ make updatestandard VERSION=<version>
 ```
@@ -219,6 +246,10 @@ ciod_to_modules.json             |          +----v----+  |  +----v----+  |      
                          modules_to_attributes.json
 ```
 
+The PS3.4 information models follow a separate path: "Extract Information Models" (`extract_information_models.py`)
+feeds both "Process CIODs" (adding the models to `ciods.json`) and "Process Information Model Attribute
+Relations" (`process_information_model_attribute_relationship.py`), which writes `information_model_to_attributes.json`.
+
 To update the parser map, please use [ASCIIFlow][asciiflow].
 
 [asciiflow]: http://asciiflow.com/
@@ -242,19 +273,18 @@ Certain parts of the DICOM Standard site cause errors when running the parser, o
 
 When we find one of these issues, we add a hard-coded fix in the relevant file and add a comment starting with 'Standard workaround' that describes the issue and links to its location in the Standard. To be aware when these fixes are obsolete, we add a unit test that fails once the issue no longer exists.
 
-Current standard workarounds (as of rev.2024e):
+Current standard workarounds (as of rev.2026e):
 | *Issue description* | *Workaround location* |
 |---|---|
 | [Table TID 1004](http://dicom.nema.org/medical/dicom/current/output/chtml/part16/chapter_A.html#sect_TID_1004) has a section URL pattern ("sect_TID_1004") that doesn't exist within the HTML version of the standard | `parse_lib.py` |
 | Certain subsections are located within the base section rather than having their own section (C.7.16.2.5.1 should be within C.7.16.2.5, but `sect_C.7.16.2.5.html` is invalid) | `parse_lib.py`<br>`extract_modules_macros_with_attributes.py` |
 | \*[The Enhanced MR Color Image IOD](http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.36.4.4.html) references the Enhanced MR Image IOD's functional group macros table instead of having its own (they would be identical tables) | `extract_ciod_func_group_macro_tables.py` |
-| \*[Table F.3-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_F.3.html#table_F.3-1) has no "Information Entity" column so the href is in the second column | `extract_ciod_module_tables.py` |
-| [Table A.89.4-1](https://dicom.nema.org/medical/dicom/2023c/output/chtml/part03/sect_A.89.4.html#table_A.89.4-1) Mismatch of 'Photoacoustic Reconstruction Algorithm' name | `extract_ciod_func_group_macro_tables.py`<br>`parse_lib.py`<br>`process_ciod_func_group_macro_relationship.py` |
 | The "Referenced Patient Alias Sequence" attribute is noted to be retired in [Table 6-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_6.html#para_74d743fc-e532-4817-8477-58d1e9a8de57) but is not retired in [Table E.1-1](https://dicom.nema.org/medical/dicom/current/output/html/part15.html#para_26d0b4be-9dae-4b57-ab18-8e524dde7dc1) | `extract_conf_profile_attributes.py` |
 | The [Confocal Microscopy Image Functional Group Macros](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.90.html#sect_A.90.1.5) section doesn't have a description, causing the "module_type" value to be None when it should be "Multi-frame" | `extract_ciod_func_group_macro_tables.py` |
 | The [Confocal Microscopy Tiled Pyramidal Image Functional Group Macros](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.90.2.5.html#sect_A.90.2.5) section doesn't have a description, causing the "module_type" value to be None when it should be "Multi-frame" | `extract_ciod_func_group_macro_tables.py` |
 | [Table A.89.4-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.89.4.html#table_A.89.4-1) is missing part of the IOD name ("Photoacoustic" instead of "Photoacoustic Image") in its title | `extract_ciod_func_group_macro_tables.py` |
-| The "Pseudo-color Softcopy Presentation State" IOD Specification in [Table B.5-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1) should have an upper-case "C" in "Color" | `extract_sops.py` |
+| The "Implant Assembly Template Name" row of [Table BB.6-2](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-2) has an empty Tag cell (should be (0076,0001)) | `extract_information_models.py` |
+| The "Implant Template Group Name" row of [Table BB.6-3](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-3) has the tag (0078,0000) instead of (0078,0001) | `extract_information_models.py` |
 | \*The "Enhanced MR Image" attribute appears twice in [Table C.8-79](http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.13.html#table_C.8-79) with the same hierarchy without a conditional statement | `postprocess_merge_duplicate_nodes.py` |
 
 (\*) This issue is not caused by a typo or error in the Standard but rather an exception from the normal format and thus does not have a unit test for a fix.
@@ -275,6 +305,9 @@ Fixed workarounds:
 | \*The "Content Creator's Name" attribute appears twice in [Table C.36.8-1](http://dicom.nema.org/medical/dicom/2019c/output/chtml/part03/sect_C.36.8.html#table_C.36.8-1) with the same hierarchy without a conditional statement | `postprocess_merge_duplicate_nodes.py` | 2023e |
 | \*[Table F.3-3](http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_F.3.2.2.html#table_F.3-3) contains a "Record Selection Keys" attribute with an invalid tag ("See F.5") | `preprocess_modules_with_attributes.py` | 2023e |
 | The "Confocal Micrsocopy Tiled Pyramidal" IOD Specification in [Table B.5-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1) should include the word "Image" after "Pyramidal" | `extract_sops.py` | 2024e |
+| \*[Table F.3-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_F.3.html#table_F.3-1) has no "Information Entity" column so the href is in the second column | `extract_ciod_module_tables.py` | 2026e |
+| [Table A.89.4-1](https://dicom.nema.org/medical/dicom/2023c/output/chtml/part03/sect_A.89.4.html#table_A.89.4-1) Mismatch of 'Photoacoustic Reconstruction Algorithm' name | `extract_ciod_func_group_macro_tables.py`<br>`parse_lib.py`<br>`process_ciod_func_group_macro_relationship.py` | 2026e |
+| The "Pseudo-color Softcopy Presentation State" IOD Specification in [Table B.5-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1) should have an upper-case "C" in "Color" | `extract_sops.py` | 2026e |
 
 ## Contact
 

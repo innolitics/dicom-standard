@@ -68,7 +68,7 @@
     {
         "name":"Billing and Material Management Code",
         "id":"billing-and-material-management-code",
-        "description":"<p>\n<span href=\"#table_C.4-17\">This module </span> specifies the Attributes of the Billing and Material Management Code Module, which provide a means to transmit billing and material management codes from a modality to an Information System. It is beyond the scope of this Standard to define all the required coding schemes and the relevant codes.</p>",
+        "description":"<p>\n<span href=\"#table_C.4-17\">This module </span> specifies the Attributes of the Billing and Material Management Code Module, which provide a means to transmit billing and material management codes from a modality to an Information System. It is beyond the scope of this Standard to define all the required Coding Schemes and the relevant codes.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.4.17.html#table_C.4-17"
     },
     {
@@ -80,7 +80,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"breast-projection-x-ray-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -98,7 +98,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"breast-tomosynthesis-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -188,7 +188,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"confocal-microscopy-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -200,7 +200,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"confocal-microscopy-tiled-pyramidal-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -266,7 +266,7 @@
     {
         "name":"Current Frame Functional Groups",
         "id":"current-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current Frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#table_C.7.6.27-1"
     },
     {
@@ -308,7 +308,7 @@
     {
         "name":"Display Shutter",
         "id":"display-shutter",
-        "description":"<p>\nThe Display shutter is a geometric mask consisting of one or more combined shapes that may be applied on the image for presentation purposes in order to neutralize the display of any of the pixels located outside of the shutter shape. Geometry of the shutter is specified with respect to a row and column coordinate system where the origin is the upper left hand pixel. This origin is specified by the values 1,1 for row/column. A row coordinate represents a row spacing (vertical) and a column coordinate represents a column spacing (horizontal). Up to three different shutter shapes may be used and superimposed.</p>",
+        "description":"<p>\nThe Display shutter is a geometric mask consisting of one or more combined shapes that may be applied on the image for presentation purposes in order to neutralize the display of any of the pixels located outside of the shutter shape. Geometry of the shutter is specified with respect to a row and column coordinate system where the origin is the upper left hand pixel. This origin is specified by the Values 1,1 for row/column. A row coordinate represents a row spacing (vertical) and a column coordinate represents a column spacing (horizontal). Up to three different shutter shapes may be used and superimposed.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.11.html#table_C.7-17"
     },
     {
@@ -324,6 +324,12 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.10.4.html#table_C.10-4"
     },
     {
+        "name":"Displayed Waveform Segment",
+        "id":"displayed-waveform-segment",
+        "description":"<p>\nThis Module defines Attributes required to define waveform segments and the properties how to display them. A waveform segment is a temporal portion of a waveform (\"segment of interest\").</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.4.html#table_C.39.4-1"
+    },
+    {
         "name":"Double Floating Point Image Pixel",
         "id":"double-floating-point-image-pixel",
         "description":"<p>\n<span href=\"#table_PS3.3_C.7.6.25-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.25.html#sect_C.7.6.25\" target=\"_blank\">Double Floating Point Image Pixel Module</a>. This Module differs from the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.3.html#sect_C.7.6.3\" target=\"_blank\">Section\u00a0C.7.6.3</a>\n<a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.3.html#sect_C.7.6.3\" target=\"_blank\">Image Pixel Module</a> in that:</p>",
@@ -332,7 +338,7 @@
     {
         "name":"DX Anatomy Imaged",
         "id":"dx-anatomy-imaged",
-        "description":"<p>\n<span href=\"#table_C.8-69\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#sect_C.8.11.2\" target=\"_blank\">DX Anatomy Imaged Module</a>, which describe the anatomy contained in a DX IOD.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-69\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#sect_C.8.11.2\" target=\"_blank\">DX Anatomy Imaged Module</a>, which describe the anatomy contained in a <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.26.html#sect_A.26\" target=\"_blank\">Digital X-Ray Image IOD</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#table_C.8-69"
     },
     {
@@ -374,7 +380,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-continuous-rt-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -392,7 +398,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-ct-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -410,13 +416,13 @@
     {
         "name":"Enhanced Mammography Series",
         "id":"enhanced-mammography-series",
-        "description":"<p>\nThe Breast Tomosynthesis Image IOD uses the <span href=\"#sect_C.7.3.1\">This module </span>, specialized by the Enhanced Mammography Series Module, to describe the DICOM Series Entity described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.3\" target=\"_blank\">Section\u00a0A.1.2.3</a>, and to define what constitutes a Series for the context of a Breast Tomosynthesis device.</p>",
+        "description":"<p>\nThe <span href=\"#sect_A.55\">This module </span> uses the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.3.html#sect_C.7.3.1\" target=\"_blank\">General Series Module</a>, specialized by the Enhanced Mammography Series Module, to describe the DICOM Series Entity described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.3\" target=\"_blank\">Section\u00a0A.1.2.3</a>, and to define what constitutes a Series for the context of a Breast Tomosynthesis device.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.10.html#table_C.8-76b"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-mr-color-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -428,7 +434,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-mr-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -442,6 +448,12 @@
         "id":"enhanced-palette-color-lookup-table",
         "description":"<p>\n<span href=\"#table_C.7.6.23-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#sect_C.7.6.23\" target=\"_blank\">Enhanced Palette Color Lookup Table Module</a>, which define data flow through the Enhanced Blending and Display Pipeline. See <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#sect_C.7.6.23.1\" target=\"_blank\">Section\u00a0C.7.6.23.1</a> for an overview of the Enhanced Blending and Display Pipeline.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#table_C.7.6.23-1"
+    },
+    {
+        "name":"Enhanced Patient Orientation",
+        "id":"enhanced-patient-orientation",
+        "description":"<p>\n<span href=\"#table_C.7.6.30-1\">This module </span> specifies the Attributes of the Enhanced Patient Orientation Module, which describe the patient orientation with respect to gravity and equipment</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.30.html#table_C.7.6.30-1"
     },
     {
         "name":"Enhanced PET Acquisition",
@@ -464,7 +476,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-pet-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -494,7 +506,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-rt-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -512,7 +524,7 @@
     {
         "name":"Enhanced US Image",
         "id":"enhanced-us-image",
-        "description":"<p>\n<span href=\"#table_C.8.24.3-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#sect_C.8.24.3\" target=\"_blank\">Enhanced US Image Module</a>. As described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.6\" target=\"_blank\">Section\u00a0A.1.2.6</a>, the Attributes in this Module apply to the first frame of a multi-frame image; any or all of this information may be overridden by Attributes in Per-Frame Functional Groups.</p>",
+        "description":"<p>\n<span href=\"#table_C.8.24.3-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#sect_C.8.24.3\" target=\"_blank\">Enhanced US Image Module</a>. As described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.6\" target=\"_blank\">Section\u00a0A.1.2.6</a>, the Attributes in this Module apply to the first Frame of a Multi-frame Image; any or all of this information may be overridden by Attributes in Per-Frame Functional Groups.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#table_C.8.24.3-1"
     },
     {
@@ -524,13 +536,13 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-us-volume-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-xa-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -542,7 +554,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"enhanced-xrf-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -554,7 +566,7 @@
     {
         "name":"Excluded Intervals",
         "id":"excluded-intervals",
-        "description":"<p>\nThe Excluded Intervals Module indicates those periods within Acquisition Duration (0018,9073) during which no volume acquisition takes place. It provides information not available at the frame level or image level, since individual frames of the volume may have been built-up over a time period within which some intervals were excluded from acquisition. Further, it provides information that is not specific to associated waveform objects since the fact that volume acquisition was excluded during these intervals is a characteristic of the volume, not the associated waveform(s), see <span href=\"#figure_C.8.24.5-1\">This module </span>. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_C.8.24.5-1\" target=\"_blank\">Table\u00a0C.8.24.5-1</a> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.5.html#sect_C.8.24.5\" target=\"_blank\">Excluded Intervals Module</a>.</p>",
+        "description":"<p>\nThe Excluded Intervals Module indicates those periods within Acquisition Duration (0018,9073) during which no volume acquisition takes place. It provides information not available at the Frame level or image level, since individual Frames of the volume may have been built-up over a time period within which some intervals were excluded from acquisition. Further, it provides information that is not specific to associated waveform objects since the fact that volume acquisition was excluded during these intervals is a characteristic of the volume, not the associated waveform(s), see <span href=\"#figure_C.8.24.5-1\">This module </span>. <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part03.html#table_C.8.24.5-1\" target=\"_blank\">Table\u00a0C.8.24.5-1</a> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.5.html#sect_C.8.24.5\" target=\"_blank\">Excluded Intervals Module</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.5.html#table_C.8.24.5-1"
     },
     {
@@ -572,7 +584,7 @@
     {
         "name":"Frame Extraction",
         "id":"frame-extraction",
-        "description":"<p>\n<span href=\"#table_C.12-9\">This module </span> defines the Attributes that describe the frames extracted if the SOP Instance was created in response to a Frame-Level retrieve request.</p>",
+        "description":"<p>\n<span href=\"#table_C.12-9\">This module </span> defines the Attributes that describe the Frames extracted if the SOP Instance was created in response to a Frame-Level retrieve request.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.12.3.html#table_C.12-9"
     },
     {
@@ -708,6 +720,18 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.23.2.html#table_C.23.2-1"
     },
     {
+        "name":"Height Map Segmentation Image",
+        "id":"height-map-segmentation-image",
+        "description":"<p>\n<span href=\"#table_C.8.20-5\">This module </span> defines the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.5.html#sect_C.8.20.5\" target=\"_blank\">Height Map Segmentation Image Module</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.5.html#table_C.8.20-5"
+    },
+    {
+        "name":"Multi-frame Functional Groups",
+        "id":"height-map-segmentation-multi-frame-functional-groups",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
+    },
+    {
         "name":"ICC Profile",
         "id":"icc-profile",
         "description":"<p>\n<span href=\"#table_C.11.15-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.15.html#sect_C.11.15\" target=\"_blank\">ICC Profile Module</a>, which identify and describe an ICC Profile.</p>",
@@ -716,7 +740,7 @@
     {
         "name":"Image - Equipment Coordinate Relationship",
         "id":"image---equipment-coordinate-relationship",
-        "description":"<p>\n<span href=\"#table_C.7.6.21-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.21.html#sect_C.7.6.21\" target=\"_blank\">Image - Equipment Coordinate Relationship Module</a>, which specify how the equipment (e.g., gantry) and patient oriented coordinate system (in conjunction with Image Position (Patient) (0020,0032) and Image Orientation (Patient) (0020,0037) Attributes) are related.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.21-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.21.html#sect_C.7.6.21\" target=\"_blank\">Image - Equipment Coordinate Relationship Module</a>, which specify how the equipment (e.g., gantry) and patient oriented coordinate system (in conjunction with Image Position (Patient) (0020,0032) and Image Orientation (Patient) (0020,0037)) are related.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.21.html#table_C.7.6.21-1"
     },
     {
@@ -800,7 +824,7 @@
     {
         "name":"Intraocular Lens Calculations",
         "id":"intraocular-lens-calculations",
-        "description":"<p>\n<span href=\"#table_C.8.25.16-1\">This module </span> defines the Attributes used to calculate the power of an intraocular lens to be placed in a patient's eye. This is typically done for both eyes for comparison, but may be for just one eye. Values used may be measurements acquired using the axial length measurements device, manually entered, or derived from a referenced SOP class or other data source.</p>",
+        "description":"<p>\n<span href=\"#table_C.8.25.16-1\">This module </span> defines the Attributes used to calculate the power of an intraocular lens to be placed in a patient's eye. This is typically done for both eyes for comparison, but may be for just one eye. Values used may be measurements acquired using the axial length measurements device, manually entered, or derived from a referenced SOP Class or other data source.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.25.16.html#table_C.8.25.16-1"
     },
     {
@@ -842,7 +866,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"intravascular-optical-coherence-tomography-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -890,19 +914,19 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"legacy-converted-enhanced-ct-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"legacy-converted-enhanced-mr-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"legacy-converted-enhanced-pet-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -938,7 +962,7 @@
     {
         "name":"Mask",
         "id":"mask",
-        "description":"<p>\n<span href=\"#table_C.7-16\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#sect_C.7.6.10\" target=\"_blank\">Mask Module</a>, which describe mask operations for a Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.7-16\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#sect_C.7.6.10\" target=\"_blank\">Mask Module</a>, which describe mask operations for a Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#table_C.7-16"
     },
     {
@@ -976,6 +1000,12 @@
         "id":"modality-lut",
         "description":"<p>\n<span href=\"#table_C.11-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.html#sect_C.11.1\" target=\"_blank\">Modality LUT Module</a>, which describe the Modality LUT.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.html#table_C.11-1"
+    },
+    {
+        "name":"Montage Activation",
+        "id":"montage-activation",
+        "description":"<p>\nThis Module defines Attributes recording the timepoints of montage activation.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.5.html#table_C.39.5-1"
     },
     {
         "name":"MPR Volumetric Presentation State Display",
@@ -1016,7 +1046,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"mr-spectroscopy-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1034,7 +1064,7 @@
     {
         "name":"Multi-frame",
         "id":"multi-frame",
-        "description":"<p>\n<span href=\"#table_C.7-14\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.6.html#sect_C.7.6.6\" target=\"_blank\">Multi-frame Module</a>, which describe a Multi-frame pixel data Image.</p>",
+        "description":"<p>\n<span href=\"#table_C.7-14\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.6.html#sect_C.7.6.6\" target=\"_blank\">Multi-frame Module</a>, which describe a Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.6.html#table_C.7-14"
     },
     {
@@ -1046,31 +1076,31 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"multi-frame-grayscale-byte-secondary-capture-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"multi-frame-grayscale-word-secondary-capture-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"Multi-frame Overlay",
         "id":"multi-frame-overlay",
-        "description":"<p>\n<span href=\"#table_C.9-3\">This module </span> specifies the Attributes of a Multi-frame overlay, or of a single frame overlay applied to a specific image frame. This Module specifies additional Attributes for overlay planes specified in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.9.2.html#sect_C.9.2\" target=\"_blank\">Section\u00a0C.9.2 Overlay Plane Module</a>. All Overlay frames have the same characteristics.</p>",
+        "description":"<p>\n<span href=\"#table_C.9-3\">This module </span> specifies the Attributes of a Multi-frame overlay, or of a single frame overlay applied to a specific image Frame. This Module specifies additional Attributes for overlay planes specified in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.9.2.html#sect_C.9.2\" target=\"_blank\">Section\u00a0C.9.2 Overlay Plane Module</a>. All Overlay Frames have the same characteristics.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.9.3.html#table_C.9-3"
     },
     {
         "name":"Multi-frame Functional Groups",
         "id":"multi-frame-true-color-secondary-capture-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1112,13 +1142,13 @@
     {
         "name":"NM Multi-frame",
         "id":"nm-multi-frame",
-        "description":"<p>\n<span href=\"#table_C.8-7\">This module </span> specifies the Attributes of the NM Multi-frame Image. This Module is always included in a NM SOP Instance, even if there is only one frame in the image.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-7\">This module </span> specifies the Attributes of the NM Multi-frame Image. This Module is always included in a NM SOP Instance, even if there is only one Frame in the image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.8.html#table_C.8-7"
     },
     {
         "name":"NM Multi-Gated Acquisition",
         "id":"nm-multi-gated-acquisition",
-        "description":"<p>\n<span href=\"#table_C.8-13\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.13.html#sect_C.8.4.13\" target=\"_blank\">NM Multi-gated Acquisition Module</a>, which describe a multi-gated acquisition image performed on the patient. This refers to frames acquired while the patient is connected to a gating device.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-13\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.13.html#sect_C.8.4.13\" target=\"_blank\">NM Multi-gated Acquisition Module</a>, which describe a multi-gated acquisition image performed on the patient. This refers to Frames acquired while the patient is connected to a gating device.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.13.html#table_C.8-13"
     },
     {
@@ -1130,13 +1160,13 @@
     {
         "name":"NM Phase",
         "id":"nm-phase",
-        "description":"<p>\n<span href=\"#table_C.8-14\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.14.html#sect_C.8.4.14\" target=\"_blank\">NM Phase Module</a>, which describe dynamic phases of a dynamic acquisition image performed on the patient. This Module is present only when Image Type (0008,0008), Value 3, is equal to DYNAMIC. A phase is defined as a collection of frames in which the acquisition time per frame and the time delay between frames remains constant. A new phase shall be defined whenever there is a change in the time between frames, the acquisition time per frame, or the position of the patient relative to the detector.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-14\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.14.html#sect_C.8.4.14\" target=\"_blank\">NM Phase Module</a>, which describe dynamic phases of a dynamic acquisition image performed on the patient. This Module is present only when Image Type (0008,0008), Value 3, is equal to DYNAMIC. A phase is defined as a collection of Frames in which the acquisition time per Frame and the time delay between Frames remains constant. A new phase shall be defined whenever there is a change in the time between Frames, the acquisition time per Frame, or the position of the patient relative to the detector.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.14.html#table_C.8-14"
     },
     {
         "name":"NM Reconstruction",
         "id":"nm-reconstruction",
-        "description":"<p>\n<span href=\"#table_C.8-15\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.15.html#sect_C.8.4.15\" target=\"_blank\">NM Reconstruction Module</a>, which that describe Nuclear Medicine reconstructed volumes. Reconstructed volumes are created by applying a transformation (reconstruction) process to the acquired Tomo frames. This Module is present only when Image Type (0008,0008) Value 3 is equal to RECON TOMO or RECON GATED TOMO.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-15\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.15.html#sect_C.8.4.15\" target=\"_blank\">NM Reconstruction Module</a>, which that describe Nuclear Medicine reconstructed volumes. Reconstructed volumes are created by applying a transformation (reconstruction) process to the acquired Tomo Frames. This Module is present only when Image Type (0008,0008) Value 3 is equal to RECON TOMO or RECON GATED TOMO.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.4.15.html#table_C.8-15"
     },
     {
@@ -1172,7 +1202,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"ophthalmic-optical-coherence-tomography-b-scan-volume-analysis-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1262,7 +1292,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"ophthalmic-tomography-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1316,7 +1346,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"parametric-map-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1454,7 +1484,7 @@
     {
         "name":"Photoacoustic Acquisition Parameters",
         "id":"photoacoustic-acquisition-parameters",
-        "description":"<p>\nThis section describes Photoacoustic Imaging parameters that are constant for the acquisition of all frames in this image.</p>",
+        "description":"<p>\nThis section describes Photoacoustic Imaging parameters that are constant for the acquisition of all Frames in this image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.34.2.html#table_C.8.34.2-1"
     },
     {
@@ -1466,7 +1496,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"photoacoustic-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1598,13 +1628,13 @@
     {
         "name":"Real-Time Acquisition",
         "id":"real-time-acquisition",
-        "description":"<p>\n<span href=\"#table_C.7.6.28-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.28.html#sect_C.7.6.28\" target=\"_blank\">Real-Time Acquisition Module</a>, which are related to all frames when the IOD is transported using Real-Time Communication.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.28-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.28.html#sect_C.7.6.28\" target=\"_blank\">Real-Time Acquisition Module</a>, which are related to all Frames when the IOD is transported using Real-Time Communication.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.28.html#table_C.7.6.28-1"
     },
     {
         "name":"Current Frame Functional Groups",
         "id":"real-time-audio-waveform-current-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current Frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#table_C.7.6.27-1"
     },
     {
@@ -1616,13 +1646,13 @@
     {
         "name":"Current Frame Functional Groups",
         "id":"real-time-video-endoscopic-image-current-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current Frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#table_C.7.6.27-1"
     },
     {
         "name":"Current Frame Functional Groups",
         "id":"real-time-video-photographic-image-current-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.27-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#sect_C.7.6.27\" target=\"_blank\">Current Frame Functional Groups Module</a>, which are related to the current Frame when the IOD is transported using Real-Time Communication. It corresponds to the \"per-frame\" Attribute for the non-Real-Time IODs.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.27.html#table_C.7.6.27-1"
     },
     {
@@ -1690,6 +1720,12 @@
         "id":"rt-beams-delivery-instruction",
         "description":"<p>\nThe RT Beams Delivery Instruction Module contains additional information required by a Treatment Delivery System (TDS) when specifying delivery of an external beam radiotherapy treatment. This information is supplied by a Treatment Management System (TMS) when it creates an RT Beams Delivery Instruction SOP Instance, a composite SOP Instance in turn referenced by a Unified Procedure Step (UPS) in the Unified Procedure Step model.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.8.29.html#table_C.8.8.29-1"
+    },
+    {
+        "name":"RT Beams Salvage Record",
+        "id":"rt-beams-salvage-record",
+        "description":"<p>\n<strong>Table\u00a0C.8.8.31-1.\u00a0RT Beams Salvage Record Module Attributes</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.8.31.html#table_C.8.8.31-1"
     },
     {
         "name":"RT Beams Session Record",
@@ -1792,6 +1828,12 @@
         "id":"rt-ion-beams",
         "description":"<p>\nThe RT Ion Beams Module contains information defining equipment parameters for delivery of external Ion radiation beams.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.8.25.html#table_C.8.8.25-1"
+    },
+    {
+        "name":"RT Ion Beams Salvage Record",
+        "id":"rt-ion-beams-salvage-record",
+        "description":"<p>\n<strong>Table\u00a0C.8.8.32-1.\u00a0RT Ion Beams Salvage Record Module Attributes</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.8.32.html#table_C.8.8.32-1"
     },
     {
         "name":"RT Ion Beams Session Record",
@@ -1940,13 +1982,13 @@
     {
         "name":"SC Multi-frame Image",
         "id":"sc-multi-frame-image",
-        "description":"<p>\n<span href=\"#table_C.8-25b\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#sect_C.8.6.3\" target=\"_blank\">SC Multi-frame Image Module</a>, which describe SC Multi-frame images.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-25b\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#sect_C.8.6.3\" target=\"_blank\">SC Multi-frame Image Module</a>, which describe SC Multi-frame Images.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#table_C.8-25b"
     },
     {
         "name":"SC Multi-frame Vector",
         "id":"sc-multi-frame-vector",
-        "description":"<p>\n<span href=\"#table_C.8-25c\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#sect_C.8.6.4\" target=\"_blank\">SC Multi-frame Vector Module</a>, which may be the target of the Frame Increment Pointer (0028,0009) for SC Multi-frame images.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-25c\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#sect_C.8.6.4\" target=\"_blank\">SC Multi-frame Vector Module</a>, which may be the target of the Frame Increment Pointer (0028,0009) for SC Multi-frame Images.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#table_C.8-25c"
     },
     {
@@ -1976,7 +2018,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"segmentation-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -1984,6 +2026,12 @@
         "id":"segmentation-series",
         "description":"<p>\n<span href=\"#table_C.8.20-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.html#sect_C.8.20.1\" target=\"_blank\">Segmentation Series Module</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.html#table_C.8.20-1"
+    },
+    {
+        "name":"Single-Frame CT Series",
+        "id":"single-frame-ct-series",
+        "description":"<p>\n<span href=\"#table_C.8.2.3-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.2.3.html#sect_C.8.2.3\" target=\"_blank\">Single-Frame CT Series Module</a>, which describe single-frame CT series.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.2.3.html#table_C.8.2.3-1"
     },
     {
         "name":"Slide Coordinates",
@@ -2018,7 +2066,7 @@
     {
         "name":"Sparse Multi-frame Functional Groups",
         "id":"sparse-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.29-1\">This module </span> specifies the Attributes of the Sparse Multi-frame Functional Groups Module. This Module is included in SOP Instances which contain frames acquired continuously with a high frame rate, resulting in a high number of frames.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.29-1\">This module </span> specifies the Attributes of the Sparse Multi-frame Functional Groups Module. This Module is included in SOP Instances which contain Frames acquired continuously with a high Frame rate, resulting in a high number of Frames.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.29.html#table_C.7.6.29-1"
     },
     {
@@ -2060,7 +2108,7 @@
     {
         "name":"SR Document Content",
         "id":"sr-document-content",
-        "description":"<p>\nThis section specifies the Attributes contained in the <span href=\"#sect_C.17.3\">This module </span>. The Attributes in this Module convey the content of an SR Document.</p>",
+        "description":"<p>\n<span href=\"#table_C.17-4\">This module </span> specifies the Attributes contained in the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.17.3.html#sect_C.17.3\" target=\"_blank\">SR Document Content Module</a>. The Attributes in this Module convey the content of an SR Document.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.17.3.html#table_C.17-4"
     },
     {
@@ -2078,7 +2126,7 @@
     {
         "name":"Stereometric Relationship",
         "id":"stereometric-relationship",
-        "description":"<p>\nThe stereometric relationship Module is used to identify pairs of images that may be viewed in stereo. It is possible that the same image or frame may be a member of multiple pairs. The images forming a pair shall be in different SOP Instances. The images forming a pair can be in different Series. All Instances referenced in this Module shall be in the same Study as the Instance in which the Module occurs.</p>",
+        "description":"<p>\nThe stereometric relationship Module is used to identify pairs of images that may be viewed in stereo. It is possible that the same image or Frame may be a member of multiple pairs. The images forming a pair shall be in different SOP Instances. The images forming a pair can be in different Series. All Instances referenced in this Module shall be in the same Study as the Instance in which the Module occurs.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.18.2.html#table_C.8.18.2-1"
     },
     {
@@ -2090,7 +2138,7 @@
     {
         "name":"Storage Commitment",
         "id":"storage-commitment",
-        "description":"<p>\n<span href=\"#table_C.14-1\">This module </span> defines the Attributes for referencing SOP Instances that are contained in a Storage Commitment Request/Response.</p>",
+        "description":"<p>\n<span href=\"#table_C.14-1\">This module </span> defines the Attributes for referencing SOP Instances that are contained in a Storage Commitment request or response.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.14.html#table_C.14-1"
     },
     {
@@ -2116,6 +2164,12 @@
         "id":"structured-display-image-box",
         "description":"<p>\n<span href=\"#table_C.11.17-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.17.html#sect_C.11.17\" target=\"_blank\">Structured Display Image Box Module</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.17.html#table_C.11.17-1"
+    },
+    {
+        "name":"Structured Waveform Annotation",
+        "id":"structured-waveform-annotation",
+        "description":"<p>\nThis Module defines how a display device applies waveform annotations that are stored in a separate SR document to a waveform.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.2.html#table_C.39.2-1"
     },
     {
         "name":"Subjective Refraction Measurements",
@@ -2176,6 +2230,12 @@
         "id":"target-luminance-characteristics",
         "description":"<p>\nThis Module is a library of target luminance characteristics to be achieved in the calibration of specific configurations of specific Display Subsystems.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.32.2.html#table_C.32.2-1"
+    },
+    {
+        "name":"Textual Waveform Annotation",
+        "id":"textual-waveform-annotation",
+        "description":"<p>\nThis Module defines Attributes of textual annotations that shall be made available by a display device to be applied to a waveform. The text is defined in position relative to the waveform time information.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.3.html#table_C.39.3-1"
     },
     {
         "name":"Timezone",
@@ -2258,7 +2318,7 @@
     {
         "name":"Variable Modality LUT",
         "id":"variable-modality-lut",
-        "description":"<p>\n<span href=\"#table_C.11.35-1\">This module </span> specifies the Attributes of the Variable Modality LUT Module, in which each item of the Variable Modality LUT Sequence describes a Modality LUT for a subset of images listed in the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.11.html#sect_C.11.11\" target=\"_blank\">Presentation State Relationship Module</a>.</p>",
+        "description":"<p>\n<span href=\"#table_C.11.35-1\">This module </span> specifies the Attributes of the Variable Modality LUT Module, in which each Item of the Variable Modality LUT Sequence describes a Modality LUT for a subset of images listed in the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.11.html#sect_C.11.11\" target=\"_blank\">Presentation State Relationship Module</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.35.html#table_C.11.35-1"
     },
     {
@@ -2354,7 +2414,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"vl-whole-slide-microscopy-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -2412,6 +2472,18 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.10.8.html#table_C.10-8"
     },
     {
+        "name":"Waveform Presentation Montage",
+        "id":"waveform-presentation-montage",
+        "description":"<p>\nThis Module contains Attributes describing presentation montages of waveform channels.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.6.html#table_C.39.6-1"
+    },
+    {
+        "name":"Waveform Presentation State Relationship",
+        "id":"waveform-presentation-state-relationship",
+        "description":"<p>\n<span href=\"#table_C.39.1-1\">This module </span> specifies the Attributes of the Waveform Presentation State Relationship Module, which describe the waveforms to which a Waveform Presentation State applies.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.39.html#table_C.39.1-1"
+    },
+    {
         "name":"Whole Slide Microscopy Image",
         "id":"whole-slide-microscopy-image",
         "description":"<p>\n<span href=\"#table_C.8.12.4-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.12.4.html#sect_C.8.12.4\" target=\"_blank\">Whole Slide Microscopy Image Module</a>.</p>",
@@ -2456,7 +2528,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"x-ray-3d-angiographic-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -2474,7 +2546,7 @@
     {
         "name":"Multi-frame Functional Groups",
         "id":"x-ray-3d-craniofacial-image-multi-frame-functional-groups",
-        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one Frame in the Instance.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
@@ -2552,7 +2624,7 @@
     {
         "name":"X-Ray Tomography Acquisition",
         "id":"x-ray-tomography-acquisition",
-        "description":"<p>\nThis Module specifies the Attributes of a Tomography acquisition (translation of X-Ray source during the acquisition of a single-frame image).</p>",
+        "description":"<p>\nThis Module specifies the Attributes of a Tomography acquisition (translation of X-Ray source during the acquisition of a Single-frame Image).</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.7.7.html#table_C.8-32"
     },
     {
@@ -2582,7 +2654,7 @@
     {
         "name":"XA/XRF Presentation State Mask",
         "id":"xa-xrf-presentation-state-mask",
-        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#sect_C.11.19\" target=\"_blank\">XA/XRF Presentation State Mask Module</a>, which describe mask operations for a XA/XRF Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#sect_C.11.19\" target=\"_blank\">XA/XRF Presentation State Mask Module</a>, which describe mask operations for a XA/XRF Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#table_C.11.19-1"
     },
     {
@@ -2594,7 +2666,7 @@
     {
         "name":"XA/XRF Presentation State Shutter",
         "id":"xa-xrf-presentation-state-shutter",
-        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#sect_C.11.20\" target=\"_blank\">XA/XRF Presentation State Shutter Module</a>, which describe shutter operations for a XA/XRF Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#sect_C.11.20\" target=\"_blank\">XA/XRF Presentation State Shutter Module</a>, which describe shutter operations for a XA/XRF Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#table_C.11.20-1"
     },
     {

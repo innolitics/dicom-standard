@@ -13,6 +13,8 @@ jobs:
   make:
     name: Run make
     runs-on: ubuntu-latest
+    outputs:
+      revision: ${{ steps.revision.outputs.revision }}
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python ${{ env.PYTHON_VERSION }}
@@ -30,16 +32,34 @@ jobs:
           make updatestandard VERSION='${{ env.DICOM_VERSION }}'
           make -j
         working-directory: dicom_standard
+      # NEMA publishes the newest edition only under "current", so read the revision from the HTML itself
+      - name: Read standard revision
+        id: revision
+        run: |
+          revision=$(grep -o -m1 'DICOM PS3.3 20[0-9][0-9][a-z]' standard/part03.html | awk '{print $3}')
+          if [ -z "$revision" ]; then
+            echo "Could not read the standard revision from part03.html" >&2
+            exit 1
+          fi
+          echo "revision=$revision" >> $GITHUB_OUTPUT
+        working-directory: dicom_standard
       - name: Upload JSON files
         uses: actions/upload-artifact@v4
         with:
           name: new_standard
-          path: dicom_standard/dist/*
-  test-and-commit:
+          path: dicom_standard/dist/*.json
+      - name: Upload HTML files
+        uses: actions/upload-artifact@v4
+        with:
+          name: new_standard_html
+          path: dicom_standard/standard/*.html
+  test-and-open-pr:
     needs: make
-    name: Run tox and commit to master
+    name: Run tox and open a pull request
     runs-on: ubuntu-latest
-    continue-on-error: true
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python ${{ env.PYTHON_VERSION }}
@@ -56,19 +76,45 @@ jobs:
         with:
           name: new_standard
           path: new_standard/
-      - name: Diff JSON files
-        run: echo "diff_lines=$(diff -qr standard new_standard | grep -v '.gitignore' | wc -l)" >> $GITHUB_OUTPUT
+      - name: Download updated standard HTML
+        uses: actions/download-artifact@v4
+        with:
+          name: new_standard_html
+          path: new_standard_html/
+      - name: Diff JSON and HTML files
+        run: |
+          json_lines=$(diff -qr standard new_standard | grep -v '.gitignore' | wc -l)
+          html_lines=$(diff -qr dicom_standard/standard new_standard_html | wc -l)
+          echo "diff_lines=$((json_lines + html_lines))" >> $GITHUB_OUTPUT
         id: diff_files
+      # The HTML is updated too, so the standard workaround tests run against the HTML that produced the JSON
       - name: Update standard
         run: |
           mv new_standard/*.json standard
-          rm -rf new_standard
+          mv new_standard_html/*.html dicom_standard/standard
+          rm -rf new_standard new_standard_html
         if: steps.diff_files.outputs.diff_lines > 0
       - name: Run tests
         run: tox
-      # temporary disable "publish to master", which may commit the changes in an unapproved PR  
-      # - name: Publish to master
-      #   uses: mikeal/publish-to-github-action@master
-      #   env:
-      #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      #   if: success() && steps.diff_files.outputs.diff_lines > 0
+      # Publish through a pull request rather than pushing to master, so regenerated data is reviewed
+      # before it lands. Runs only after tox has passed. Requires the repository setting
+      # "Allow GitHub Actions to create and approve pull requests".
+      - name: Open pull request
+        if: steps.diff_files.outputs.diff_lines > 0
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: master
+          branch: update-standard/${{ needs.make.outputs.revision }}
+          delete-branch: true
+          add-paths: |
+            standard/*.json
+            dicom_standard/standard/*.html
+          commit-message: 'Update standard to rev${{ needs.make.outputs.revision }}'
+          title: 'Update standard to rev${{ needs.make.outputs.revision }}'
+          body: |
+            Automated regeneration of `standard/*.json` and the source HTML in `dicom_standard/standard/`
+            from DICOM ${{ needs.make.outputs.revision }}, opened by the `update-standard` workflow.
+
+            The test suite (`tox`) passed against this data before the pull request was created.
+            Review the diff and merge to publish.

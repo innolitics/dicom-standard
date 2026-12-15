@@ -16,11 +16,11 @@ all: core_tables relationship_tables dist/references.json
 
 core_tables: dist/ciods.json dist/modules.json dist/macros.json dist/attributes.json dist/sops.json dist/confidentiality_profile_attributes.json
 
-relationship_tables: dist/ciod_to_modules.json dist/ciod_to_func_group_macros.json dist/module_to_attributes.json dist/macro_to_attributes.json
+relationship_tables: dist/ciod_to_modules.json dist/ciod_to_func_group_macros.json dist/module_to_attributes.json dist/macro_to_attributes.json dist/information_model_to_attributes.json
 
 
-dist/ciods.json: tmp/raw_ciod_module_tables.json
-	$(PYTHONPATH_PREFIX) python3 process_ciods.py $< > $@
+dist/ciods.json: tmp/raw_ciod_module_tables.json tmp/raw_information_models.json
+	$(PYTHONPATH_PREFIX) python3 process_ciods.py $^ > $@
 
 dist/modules.json: tmp/preprocessed_modules_attributes.json dist/ciod_to_func_group_macros.json
 	$(PYTHONPATH_PREFIX) python3 process_modules.py $^ > $@
@@ -39,6 +39,9 @@ dist/confidentiality_profile_attributes.json: tmp/part15.html dist/attributes.js
 
 dist/ciod_to_modules.json: tmp/raw_ciod_module_tables.json
 	$(PYTHONPATH_PREFIX) python3 process_ciod_module_relationship.py $< > $@
+
+dist/information_model_to_attributes.json: tmp/raw_information_models.json
+	$(PYTHONPATH_PREFIX) python3 process_information_model_attribute_relationship.py $< > $@
 
 dist/ciod_to_func_group_macros.json: tmp/raw_ciod_func_group_macro_tables.json
 	$(PYTHONPATH_PREFIX) python3 process_ciod_func_group_macro_relationship.py $< > $@
@@ -82,6 +85,9 @@ tmp/preprocessed_macros_attributes.json: tmp/raw_module_macro_attribute_tables.j
 
 tmp/raw_ciod_module_tables.json: tmp/part03.html
 	$(PYTHONPATH_PREFIX) python3 extract_ciod_module_tables.py $< > $@
+
+tmp/raw_information_models.json: tmp/part04.html
+	$(PYTHONPATH_PREFIX) python3 extract_information_models.py $< > $@
 
 tmp/raw_ciod_func_group_macro_tables.json: tmp/part03.html
 	$(PYTHONPATH_PREFIX) python3 extract_ciod_func_group_macro_tables.py $< > $@
