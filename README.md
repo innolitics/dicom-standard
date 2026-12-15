@@ -16,7 +16,9 @@ and machine-friendly JSON files. The purpose of these JSON files is twofold:
 The finalized JSON output of this program is in the `standard` directory at the
 top level of this project.
 
-A GitHub Actions [workflow][workflow_link] regenerates the JSON files using the most current web version of the DICOM Standard at the beginning of each month. If there are any changes, the updated files are automatically pushed to `master`.
+A GitHub Actions [workflow][workflow_link] regenerates the JSON files using the most current web version of the DICOM Standard at the beginning of each month. If there are any changes and the test suite passes, the workflow opens a pull request with the updated JSON files and source HTML, named after the revision of the standard (e.g. `Update standard to rev2026e`). A maintainer reviews and merges it; nothing is pushed to `master` directly.
+
+The workflow needs the repository setting *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests* to be enabled; without it the final step fails.
 
 [nema]: http://dicom.nema.org/
 [workflow_link]: https://github.com/innolitics/dicom-standard/actions?query=workflow%3Aupdate-standard
@@ -124,7 +126,13 @@ Then copy the output to the `standard/` directory:
 ```shell
     $ cp dist/* ../standard/
 ```
-To download an older version of the DICOM Standard, run
+`make updatestandard` downloads `VERSION=current` by default. NEMA publishes the newest
+revision only under `current` (its own URL, e.g. `/2026e/`, may not exist yet), so check which
+revision you downloaded with
+```shell
+    $ grep -o -m1 'DICOM PS3.3 20[0-9][0-9][a-z]' standard/part03.html
+```
+To download a specific, older version of the DICOM Standard, run
 ```shell
     $ make updatestandard VERSION=<version>
 ```
