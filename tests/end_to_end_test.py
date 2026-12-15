@@ -62,6 +62,11 @@ def module_attribute_relationship(make_standard):
 
 
 @pytest.fixture(scope='module')
+def information_model_attribute_relationship(make_standard):
+    return pl.read_json_data('standard/information_model_to_attributes.json')
+
+
+@pytest.fixture(scope='module')
 def attribute_ids(attributes):
     return [d['id'] for d in attributes]
 
@@ -106,6 +111,15 @@ def test_valid_foreign_keys_macro_attribute(macro_attribute_relationship, macro_
 def test_valid_foreign_keys_module_attribute(module_attribute_relationship, module_ids, attribute_ids):
     for pair in module_attribute_relationship:
         assert pair['moduleId'] in module_ids
+        assert pair['path'].split(':')[-1] in attribute_ids
+
+
+@pytest.mark.endtoend
+def test_valid_foreign_keys_information_model_attribute(information_model_attribute_relationship, ciods, attribute_ids):
+    information_model_ids = {d['id'] for d in ciods if d['iodType'] == 'Information Model'}
+    for pair in information_model_attribute_relationship:
+        assert pair['ciodId'] in information_model_ids
+        assert pair['path'].split(':')[0] == pair['ciodId']
         assert pair['path'].split(':')[-1] in attribute_ids
 
 
@@ -383,6 +397,7 @@ def test_iod_types(ciods):
     iod_types = Counter(d['iodType'] for d in ciods)
     assert set(iod_types) <= {'Composite', 'Normalized', 'Information Model'}
     assert iod_types['Normalized'] == 17
+    assert iod_types['Information Model'] == 16
 
 
 @pytest.mark.endtoend
@@ -408,6 +423,43 @@ def test_normalized_iod_vertical_sample(ciods, ciod_module_relationship):
     assert [rel for rel in ciod_module_relationship if rel['ciodId'] == ciod['id']] == ciod_modules
     ups_modules = [rel for rel in ciod_module_relationship if rel['ciodId'] == 'unified-procedure-step']
     assert len(ups_modules) == 10
+
+
+@pytest.mark.endtoend
+def test_information_model_vertical_sample(ciods, ciod_module_relationship, information_model_attribute_relationship):
+    ciod = {
+        "name": "Modality Worklist Information Model",
+        "id": "modality-worklist-information-model",
+        "description": "<p>\nThe Modality Worklist Information Model is represented by the Entity Relationship diagram shown in figure <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html#sect_K.6\" target=\"_blank\">Section\u00a0K.6</a> -1.</p>",
+        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html#table_K.6-1",
+        "iodType": "Information Model"
+    }
+    model_attr = {
+        "ciodId": "modality-worklist-information-model",
+        "path": "modality-worklist-information-model:00400100:00400001",
+        "tag": "(0040,0001)",
+        "level": None,
+        "module": "Scheduled Procedure Step",
+        "matchingKeyType": "R",
+        "returnKeyType": "1",
+        "description": "<p>\nScheduled Station AE Title shall be retrieved with Single Value Matching only.</p>",
+        "linkToStandard": "http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html#table_K.6-1"
+    }
+    assert ciod in ciods
+    assert model_attr in information_model_attribute_relationship
+    assert not [rel for rel in ciod_module_relationship if rel['ciodId'] == ciod['id']]
+
+
+@pytest.mark.endtoend
+def test_study_root_reuses_patient_root_series_and_instance_levels(information_model_attribute_relationship):
+    def level_rows(model_id, level):
+        return [(rel['path'].split(':', 1)[1], rel['tag'], rel['matchingKeyType'])
+                for rel in information_model_attribute_relationship
+                if rel['ciodId'] == model_id and rel['level'] == level]
+    for level in ['Series', 'Composite Object Instance']:
+        patient_root_rows = level_rows('patient-root-query-retrieve-information-model', level)
+        assert patient_root_rows
+        assert level_rows('study-root-query-retrieve-information-model', level) == patient_root_rows
 
 
 @pytest.mark.endtoend
@@ -455,3 +507,6 @@ class TestUniqueIds:
 
     def test_no_duplicate_module_attr_paths(self, module_attribute_relationship):
         assert not self.get_duplicate_paths(module_attribute_relationship)
+
+    def test_no_duplicate_information_model_attr_paths(self, information_model_attribute_relationship):
+        assert not self.get_duplicate_paths(information_model_attribute_relationship)

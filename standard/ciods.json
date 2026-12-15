@@ -1342,5 +1342,117 @@
         "description":"<p>\nThe Inventory Creation IOD describes the Attributes that may be present in an Inventory Creation Request or Response.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_B.30.2.html#table_B.30.2-1",
         "iodType":"Normalized"
+    },
+    {
+        "name":"Patient Root Query/Retrieve Information Model",
+        "id":"patient-root-query-retrieve-information-model",
+        "description":"<p>\nThe Patient Root Query/Retrieve Information Model may be represented by the entity relationship diagram shown in <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part04.html#figure_C.6-1\" target=\"_blank\">Figure\u00a0C.6-1</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_C.6.html#table_C.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Study Root Query/Retrieve Information Model",
+        "id":"study-root-query-retrieve-information-model",
+        "description":"<p>\nThe Study Root Query/Retrieve Information Model may be represented by the entity relationship diagram shown in <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part04.html#figure_C.6-2\" target=\"_blank\">Figure\u00a0C.6-2</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_C.6.2.html#table_C.6-5",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Modality Worklist Information Model",
+        "id":"modality-worklist-information-model",
+        "description":"<p>\nThe Modality Worklist Information Model is represented by the Entity Relationship diagram shown in figure <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html#sect_K.6\" target=\"_blank\">Section\u00a0K.6</a> -1.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html#table_K.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Relevant Patient Information Model",
+        "id":"relevant-patient-information-model",
+        "description":"<p>\nIn order to serve as a Service Class Provider (SCP) of one or more Relevant Patient Information Model SOP Classes, a DICOM Application Entity (AE) possesses relevant information about patients. This information is organized into a Relevant Patient Information Model.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_Q.4.3.html#table_Q.4-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Hanging Protocol Information Model",
+        "id":"hanging-protocol-information-model",
+        "description":"<p>\nThe Hanging Protocol Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Hanging Protocol Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_U.6.html#table_U.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Product Characteristics Query Information Model",
+        "id":"product-characteristics-query-information-model",
+        "description":"<p>\nThe Product Characteristics Query Information Model is represented by the Entity Relationship diagram shown in figure <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_V.6.html#sect_V.6\" target=\"_blank\">Section\u00a0V.6</a> -1.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_V.6.html#table_V.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Substance Approval Query Information Model",
+        "id":"substance-approval-query-information-model",
+        "description":"<p>\nThe Substance Approval Query Information Model is represented by the Entity Relationship diagram shown in <a href=\"http://dicom.nema.org/medical/dicom/current/output/html/part04.html#figure_V.6-2\" target=\"_blank\">Figure\u00a0V.6-2</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_V.6.2.2.2.html#table_V.6-2",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Color Palette Information Model",
+        "id":"color-palette-information-model",
+        "description":"<p>\nThe Color Palette Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Color Palette Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_X.6.html#table_X.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Composite Instance Root Retrieve Information Model",
+        "id":"composite-instance-root-retrieve-information-model",
+        "description":"<p>\n<strong>Figure\u00a0Y.6-1.\u00a0Composite Instance Root Retrieve Information Model E-R Diagram</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_Y.6.html#table_Y.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Composite Instance Retrieve Without Bulk Data Information Model",
+        "id":"composite-instance-retrieve-without-bulk-data-information-model",
+        "description":"<p>\n<strong>Table\u00a0Z.6-1.\u00a0Composite Instance Level Keys for the Composite Instance Retrieve Without Bulk Data Information Model</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_Z.6.html#table_Z.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Implant Template Information Model",
+        "id":"implant-template-information-model",
+        "description":"<p>\nThe Implant Template Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Implant Template Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Implant Assembly Template Information Model",
+        "id":"implant-assembly-template-information-model",
+        "description":"<p>\nThe Implant Assembly Template Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Implant Assembly Template Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-2",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Implant Template Group Information Model",
+        "id":"implant-template-group-information-model",
+        "description":"<p>\nThe Implant Template Group Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Implant Template Group Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-3",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Defined Procedure Protocol Information Model",
+        "id":"defined-procedure-protocol-information-model",
+        "description":"<p>\nThe Defined Procedure Protocol Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Defined Procedure Protocol Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_HH.6.html#table_HH.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Protocol Approval Information Model",
+        "id":"protocol-approval-information-model",
+        "description":"<p>\nThe Protocol Approval Information Model consists of a single entity. In response to a given C-FIND request, the SCP shall send one C-FIND response per matching Protocol Approval Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_II.6.html#table_II.6-1",
+        "iodType":"Information Model"
+    },
+    {
+        "name":"Inventory Q/R Information Model",
+        "id":"inventory-q-r-information-model",
+        "description":"<p>\nThe Inventory Q/R Information Model is a single level entity:</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_JJ.2.2.html#table_JJ.2-1",
+        "iodType":"Information Model"
     }
 ]

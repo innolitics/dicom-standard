@@ -52,6 +52,20 @@ The generated JSON files conform to these formatting rules:
 
 - `"Composite"`: the composite IODs of PS3.3 Annex A, and the Basic Directory IOD of Annex F
 - `"Normalized"`: the non-retired normalized IODs of PS3.3 Annex B (e.g. Basic Film Session, Unified Procedure Step). PS3.3 defines no module usage for these, so their rows in `ciod_to_modules.json` have `"usage": null` and `"conditionalStatement": null`, and the `informationEntity` is the IOD name.
+- `"Information Model"`: the non-retired information models of PS3.4 used by C-FIND, C-MOVE and C-GET (e.g. Modality Worklist Information Model, Study Root Query/Retrieve Information Model). Their names keep the "Information Model" suffix, so they don't clash with IODs of the same base name. They have no rows in `ciod_to_modules.json`; their key attributes are in `information_model_to_attributes.json` instead.
+
+Each row of `information_model_to_attributes.json` is one key attribute of an information model:
+
+- `ciodId`: the information model's `id` in `ciods.json`
+- `path`: the attribute's position in the model, in the same format as `module_to_attributes.json` (Sequence nesting and expanded "Include Table" macros), ending in an `id` from `attributes.json`
+- `tag`: the attribute tag
+- `level`: the Query/Retrieve level (e.g. `"Study"`), or `null` if the model has no levels
+- `module`: the module the attribute is grouped under in the table, or `null` if the table has no module groups
+- `matchingKeyType`, `returnKeyType`: the key types (e.g. `"R"`, `"1C"`), or `null` if the table has no such column. Query/Retrieve level tables have a single key type, given as `matchingKeyType`. Any condition attached to a key type is added to the `description`.
+- `description`: the remark from the table, or `null`
+- `linkToStandard`: the table that defines the attribute (for attributes from an included macro, the macro table)
+
+Rows without a tag, such as "All other Attributes of the ... Sequence", are not attributes; their text is added to the description of the Sequence they belong to.
 
 Occasionally, files may deviate from this format when there is a very compelling reason. For example, `references.json` should be a list of reference objects where the href link is the `id` for each object. However, since almost every use case for `references.json` will use the href as a lookup, it makes more sense for the file to be set up as an object containing href to HTML pairs.
 
@@ -232,6 +246,10 @@ ciod_to_modules.json             |          +----v----+  |  +----v----+  |      
                          modules_to_attributes.json
 ```
 
+The PS3.4 information models follow a separate path: "Extract Information Models" (`extract_information_models.py`)
+feeds both "Process CIODs" (adding the models to `ciods.json`) and "Process Information Model Attribute
+Relations" (`process_information_model_attribute_relationship.py`), which writes `information_model_to_attributes.json`.
+
 To update the parser map, please use [ASCIIFlow][asciiflow].
 
 [asciiflow]: http://asciiflow.com/
@@ -265,6 +283,8 @@ Current standard workarounds (as of rev.2026e):
 | The [Confocal Microscopy Image Functional Group Macros](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.90.html#sect_A.90.1.5) section doesn't have a description, causing the "module_type" value to be None when it should be "Multi-frame" | `extract_ciod_func_group_macro_tables.py` |
 | The [Confocal Microscopy Tiled Pyramidal Image Functional Group Macros](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.90.2.5.html#sect_A.90.2.5) section doesn't have a description, causing the "module_type" value to be None when it should be "Multi-frame" | `extract_ciod_func_group_macro_tables.py` |
 | [Table A.89.4-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.89.4.html#table_A.89.4-1) is missing part of the IOD name ("Photoacoustic" instead of "Photoacoustic Image") in its title | `extract_ciod_func_group_macro_tables.py` |
+| The "Implant Assembly Template Name" row of [Table BB.6-2](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-2) has an empty Tag cell (should be (0076,0001)) | `extract_information_models.py` |
+| The "Implant Template Group Name" row of [Table BB.6-3](https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_BB.6.html#table_BB.6-3) has the tag (0078,0000) instead of (0078,0001) | `extract_information_models.py` |
 | \*The "Enhanced MR Image" attribute appears twice in [Table C.8-79](http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.13.html#table_C.8-79) with the same hierarchy without a conditional statement | `postprocess_merge_duplicate_nodes.py` |
 
 (\*) This issue is not caused by a typo or error in the Standard but rather an exception from the normal format and thus does not have a unit test for a fix.

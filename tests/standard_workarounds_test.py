@@ -1,8 +1,11 @@
+import re
+
 import pytest
 import requests
 
 # from dicom_standard.extract_conf_profile_attributes import RETIREMENT_MISMATCH_ATTRIBUTES
-from dicom_standard.extract_ciod_module_tables import is_valid_ciod_table
+from dicom_standard.extract_ciod_module_tables import is_in_retired_section, is_valid_ciod_table
+from dicom_standard.extract_information_models import INFORMATION_MODELS
 from dicom_standard.parse_lib import (
     NONSTANDARD_SECTION_IDS,
     SHORT_DICOM_URL_PREFIX,
@@ -10,8 +13,8 @@ from dicom_standard.parse_lib import (
     clean_html,
     parse_html_file,
 )
-from dicom_standard.parse_relations import table_description
-# from dicom_standard.table_utils import get_table_rows_from_ids
+from dicom_standard.parse_relations import table_description, table_id, table_name
+from dicom_standard.table_utils import get_table_rows_from_ids
 
 
 @pytest.fixture(scope='module')
@@ -127,6 +130,27 @@ def test_every_non_retired_normalized_iod_has_a_modules_table(part03):
     non_retired_iods = [title for title in iod_titles if not title.endswith('(Retired)')]
     tables = [tdiv for tdiv in all_tdivs_in_chapter(part03, 'chapter_B') if is_valid_ciod_table(tdiv)]
     assert len(tables) == len(non_retired_iods)
+
+
+def test_information_model_registry_covers_all_information_model_tables(part04):
+    # Flags information model tables added to (or removed from) PS3.4 that INFORMATION_MODELS doesn't list
+    title_pattern = re.compile(r'(Attributes|Keys) for the .* Information Model$')
+    standard_table_ids = {table_id(tdiv) for tdiv in part04.find_all('div', class_='table')
+                          if title_pattern.search(' '.join(table_name(tdiv).split())) and not is_in_retired_section(tdiv)}
+    registered_table_ids = {tid for _, _, tables in INFORMATION_MODELS for tid, _ in tables}
+    assert standard_table_ids == registered_table_ids
+
+
+def test_missing_tag_in_table_bb_6_2(part04):
+    rows = get_table_rows_from_ids(part04, ['table_BB.6-2'], col_titles=['name', 'tag'])
+    row = next(r for r in rows if r['name'] == 'Implant Assembly Template Name')
+    assert row['tag'] == '', 'Row now has a tag'
+
+
+def test_wrong_tag_in_table_bb_6_3(part04):
+    rows = get_table_rows_from_ids(part04, ['table_BB.6-3'], col_titles=['name', 'tag'])
+    row = next(r for r in rows if r['name'] == 'Implant Template Group Name')
+    assert row['tag'] == '(0078,0000)', 'Row now has the correct tag (0078,0001)'
 
 
 def test_sect_tid_1004_invalid_url():
