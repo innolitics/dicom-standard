@@ -211,6 +211,13 @@
     },
     {
         "ciodId":"ct-image",
+        "moduleId":"single-frame-ct-series",
+        "usage":"C",
+        "conditionalStatement":"Required if the SOP Class UID of this instance is 1.2.840.10008.5.1.4.1.1.2.3 (CT Image Storage - For Processing). May be present otherwise.",
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"ct-image",
         "moduleId":"frame-of-reference",
         "usage":"M",
         "conditionalStatement":null,
@@ -247,6 +254,13 @@
     {
         "ciodId":"ct-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"ct-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -408,6 +422,13 @@
     {
         "ciodId":"mr-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"mr-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -724,7 +745,7 @@
         "ciodId":"nuclear-medicine-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -836,7 +857,7 @@
         "ciodId":"ultrasound-image",
         "moduleId":"palette-color-lookup-table",
         "usage":"C",
-        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a value of PALETTE COLOR",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a Value of PALETTE COLOR",
         "informationEntity":"Image"
     },
     {
@@ -962,7 +983,7 @@
         "ciodId":"ultrasound-multi-frame-image",
         "moduleId":"synchronization",
         "usage":"C",
-        "conditionalStatement":"Required if Modality (0008,0060) = IVUS.\n\nMay be present otherwise.",
+        "conditionalStatement":"Required if Modality (0008,0060) = IVUS. May be present otherwise.",
         "informationEntity":"Frame of Reference"
     },
     {
@@ -1032,7 +1053,7 @@
         "ciodId":"ultrasound-multi-frame-image",
         "moduleId":"palette-color-lookup-table",
         "usage":"C",
-        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a value of PALETTE COLOR",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a Value of PALETTE COLOR",
         "informationEntity":"Image"
     },
     {
@@ -1109,7 +1130,7 @@
         "ciodId":"ultrasound-multi-frame-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -1206,6 +1227,13 @@
     {
         "ciodId":"secondary-capture-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -1373,6 +1401,13 @@
     },
     {
         "ciodId":"multi-frame-single-bit-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-single-bit-secondary-capture-image",
         "moduleId":"image-pixel",
         "usage":"M",
         "conditionalStatement":null,
@@ -1382,7 +1417,7 @@
         "ciodId":"multi-frame-single-bit-secondary-capture-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if Frame Increment Pointer (0028,0009) is Frame Time (0018,1063) or Frame Time Vector (0018,1065)",
+        "conditionalStatement":"Required if frame Increment Pointer (0028,0009) is frame Time (0018,1063) or frame Time Vector (0018,1065)",
         "informationEntity":"Image"
     },
     {
@@ -1431,7 +1466,7 @@
         "ciodId":"multi-frame-single-bit-secondary-capture-image",
         "moduleId":"sc-multi-frame-vector",
         "usage":"C",
-        "conditionalStatement":"Required if Number of Frames is greater than 1",
+        "conditionalStatement":"Required if Number of frames is greater than 1",
         "informationEntity":"Image"
     },
     {
@@ -1452,7 +1487,7 @@
         "ciodId":"multi-frame-single-bit-secondary-capture-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -1555,6 +1590,13 @@
     },
     {
         "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
         "moduleId":"image-pixel",
         "usage":"M",
         "conditionalStatement":null,
@@ -1564,7 +1606,7 @@
         "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if Frame Increment Pointer (0028,0009) is Frame Time (0018,1063) or Frame Time Vector (0018,1065)",
+        "conditionalStatement":"Required if frame Increment Pointer (0028,0009) is frame Time (0018,1063) or frame Time Vector (0018,1065)",
         "informationEntity":"Image"
     },
     {
@@ -1627,7 +1669,7 @@
         "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
         "moduleId":"sc-multi-frame-vector",
         "usage":"C",
-        "conditionalStatement":"Required if Number of Frames is greater than 1",
+        "conditionalStatement":"Required if Number of frames is greater than 1",
         "informationEntity":"Image"
     },
     {
@@ -1655,7 +1697,7 @@
         "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -1758,6 +1800,13 @@
     },
     {
         "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
         "moduleId":"image-pixel",
         "usage":"M",
         "conditionalStatement":null,
@@ -1767,7 +1816,7 @@
         "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if Frame Increment Pointer (0028,0009) is Frame Time (0018,1063) or Frame Time Vector (0018,1065)",
+        "conditionalStatement":"Required if frame Increment Pointer (0028,0009) is frame Time (0018,1063) or frame Time Vector (0018,1065)",
         "informationEntity":"Image"
     },
     {
@@ -1830,7 +1879,7 @@
         "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
         "moduleId":"sc-multi-frame-vector",
         "usage":"C",
-        "conditionalStatement":"Required if Number of Frames is greater than 1",
+        "conditionalStatement":"Required if Number of frames is greater than 1",
         "informationEntity":"Image"
     },
     {
@@ -1858,7 +1907,7 @@
         "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -1961,6 +2010,13 @@
     },
     {
         "ciodId":"multi-frame-true-color-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-true-color-secondary-capture-image",
         "moduleId":"image-pixel",
         "usage":"M",
         "conditionalStatement":null,
@@ -1970,7 +2026,7 @@
         "ciodId":"multi-frame-true-color-secondary-capture-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if Frame Increment Pointer (0028,0009) is Frame Time (0018,1063) or Frame Time Vector (0018,1065)",
+        "conditionalStatement":"Required if frame Increment Pointer (0028,0009) is frame Time (0018,1063) or frame Time Vector (0018,1065)",
         "informationEntity":"Image"
     },
     {
@@ -2033,7 +2089,7 @@
         "ciodId":"multi-frame-true-color-secondary-capture-image",
         "moduleId":"sc-multi-frame-vector",
         "usage":"C",
-        "conditionalStatement":"Required if Number of Frames is greater than 1",
+        "conditionalStatement":"Required if Number of frames is greater than 1",
         "informationEntity":"Image"
     },
     {
@@ -2061,7 +2117,7 @@
         "ciodId":"multi-frame-true-color-secondary-capture-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -2306,7 +2362,7 @@
         "ciodId":"x-ray-angiographic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -2558,7 +2614,7 @@
         "ciodId":"x-ray-radiofluoroscopic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -2663,7 +2719,7 @@
         "ciodId":"rt-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if multi-frame image is a cine image.",
+        "conditionalStatement":"Required if Multi-frame Image is a cine image.",
         "informationEntity":"Image"
     },
     {
@@ -2726,7 +2782,7 @@
         "ciodId":"rt-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -2852,7 +2908,7 @@
         "ciodId":"rt-dose",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Dose"
     },
     {
@@ -4153,8 +4209,15 @@
     {
         "ciodId":"rt-beams-treatment-record",
         "moduleId":"rt-beams-session-record",
-        "usage":"M",
-        "conditionalStatement":null,
+        "usage":"C",
+        "conditionalStatement":"Required if Treatment Record Content Origin (300A,0709) is absent, or is present and has Value DEVICE or SIMULATION",
+        "informationEntity":"Treatment Record"
+    },
+    {
+        "ciodId":"rt-beams-treatment-record",
+        "moduleId":"rt-beams-salvage-record",
+        "usage":"C",
+        "conditionalStatement":"\u2013 Required if Treatment Record Content Origin (300A,0709) is present and has Value USER",
         "informationEntity":"Treatment Record"
     },
     {
@@ -5162,7 +5225,7 @@
         "ciodId":"video-endoscopic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -5316,7 +5379,7 @@
         "ciodId":"video-microscopic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -5477,7 +5540,7 @@
         "ciodId":"video-photographic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -5539,8 +5602,8 @@
     {
         "ciodId":"vl-whole-slide-microscopy-image",
         "moduleId":"frame-of-reference",
-        "usage":"M",
-        "conditionalStatement":null,
+        "usage":"C",
+        "conditionalStatement":"Required if Image Type Value 3 is VOLUME or THUMBNAIL. May be present otherwise.",
         "informationEntity":"Frame of Reference"
     },
     {
@@ -5666,7 +5729,7 @@
         "ciodId":"vl-whole-slide-microscopy-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -5736,7 +5799,7 @@
         "ciodId":"real-time-video-endoscopic-image",
         "moduleId":"frame-of-reference",
         "usage":"C",
-        "conditionalStatement":"Required if multiple Instances are spatially related or if the Camera Position Functional Group Macro is present in the Current Frame Functional Groups Module",
+        "conditionalStatement":"Required if multiple Instances are spatially related or if the Camera Position Functional Group Macro is present in the Current frame Functional Groups Module",
         "informationEntity":"Frame of Reference"
     },
     {
@@ -5904,7 +5967,7 @@
         "ciodId":"real-time-video-photographic-image",
         "moduleId":"frame-of-reference",
         "usage":"C",
-        "conditionalStatement":"Required if multiple Instances are spatially related or if the Camera Position Functional Group Module is present in the Current Frame Functional Groups Module",
+        "conditionalStatement":"Required if multiple Instances are spatially related or if the Camera Position Functional Group Module is present in the Current frame Functional Groups Module",
         "informationEntity":"Frame of Reference"
     },
     {
@@ -8067,7 +8130,7 @@
         "ciodId":"basic-cardiac-electrophysiology-waveform",
         "moduleId":"synchronization",
         "usage":"C",
-        "conditionalStatement":"Required if Waveform Originality (003A,0004) value is ORIGINAL; may be present otherwise",
+        "conditionalStatement":"Required if Waveform Originality (003A,0004) Value is ORIGINAL; may be present otherwise",
         "informationEntity":"Frame of Reference"
     },
     {
@@ -11158,6 +11221,97 @@
         "informationEntity":"SR Document"
     },
     {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"synchronization",
+        "usage":"C",
+        "conditionalStatement":"shall be present if system time is synchronized to an external reference. May be present otherwise.",
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-general",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-content",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
         "ciodId":"enhanced-mr-image",
         "moduleId":"patient",
         "usage":"M",
@@ -11245,6 +11399,13 @@
         "ciodId":"enhanced-mr-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-mr-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -11357,7 +11518,7 @@
         "ciodId":"enhanced-mr-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -11443,6 +11604,13 @@
         "usage":"M",
         "conditionalStatement":null,
         "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"mr-spectroscopy",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"MR Spectroscopy"
     },
     {
         "ciodId":"mr-spectroscopy",
@@ -11539,7 +11707,7 @@
         "ciodId":"mr-spectroscopy",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"MR Spectroscopy"
     },
     {
@@ -11630,6 +11798,13 @@
         "ciodId":"enhanced-mr-color-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-mr-color-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -11735,7 +11910,7 @@
         "ciodId":"enhanced-mr-color-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -11929,6 +12104,13 @@
     },
     {
         "ciodId":"enhanced-ct-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-ct-image",
         "moduleId":"enhanced-contrast-bolus",
         "usage":"C",
         "conditionalStatement":"Required if contrast media was applied.",
@@ -12029,7 +12211,7 @@
         "ciodId":"enhanced-ct-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -12512,7 +12694,7 @@
         "ciodId":"ophthalmic-photography-8-bit-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -12617,7 +12799,7 @@
         "ciodId":"ophthalmic-photography-16-bit-image",
         "moduleId":"enhanced-contrast-bolus",
         "usage":"C",
-        "conditionalStatement":"Required if contrast was administered; See Section\u00a0A.42.4.2",
+        "conditionalStatement":"Required if contrast was administered; see Section\u00a0A.42.4.2",
         "informationEntity":"Image"
     },
     {
@@ -12701,7 +12883,7 @@
         "ciodId":"ophthalmic-photography-16-bit-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -13282,7 +13464,7 @@
         "ciodId":"enhanced-xa-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -13520,7 +13702,7 @@
         "ciodId":"enhanced-xrf-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -13750,8 +13932,15 @@
     {
         "ciodId":"rt-ion-beams-treatment-record",
         "moduleId":"rt-ion-beams-session-record",
-        "usage":"M",
-        "conditionalStatement":null,
+        "usage":"C",
+        "conditionalStatement":"Required if Treatment Record Content Origin (300A,0709) is absent, or is present and has Value DEVICE or SIMULATION",
+        "informationEntity":"Treatment Record"
+    },
+    {
+        "ciodId":"rt-ion-beams-treatment-record",
+        "moduleId":"rt-ion-beams-salvage-record",
+        "usage":"C",
+        "conditionalStatement":"\u2013 Required if Treatment Record Content Origin (300A,0709) is present and has Value USER",
         "informationEntity":"Treatment Record"
     },
     {
@@ -13891,7 +14080,7 @@
         "ciodId":"segmentation",
         "moduleId":"microscope-slide-layer-tile-organization",
         "usage":"C",
-        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is present with a value of TILED_FULL. May be present otherwise.",
+        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is present with a Value of TILED_FULL. May be present otherwise.",
         "informationEntity":"Image"
     },
     {
@@ -13924,6 +14113,13 @@
     },
     {
         "ciodId":"segmentation",
+        "moduleId":"palette-color-lookup-table",
+        "usage":"C",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a Value of PALETTE COLOR.",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"segmentation",
         "moduleId":"specimen",
         "usage":"U",
         "conditionalStatement":null,
@@ -13938,6 +14134,13 @@
     },
     {
         "ciodId":"segmentation",
+        "moduleId":"icc-profile",
+        "usage":"C",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a Value of PALETTE COLOR.",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"segmentation",
         "moduleId":"sop-common",
         "usage":"M",
         "conditionalStatement":null,
@@ -13947,7 +14150,7 @@
         "ciodId":"segmentation",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -14122,7 +14325,7 @@
         "ciodId":"ophthalmic-tomography-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -14339,7 +14542,7 @@
         "ciodId":"x-ray-3d-angiographic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -14535,7 +14738,7 @@
         "ciodId":"x-ray-3d-craniofacial-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -14738,7 +14941,7 @@
         "ciodId":"breast-tomosynthesis-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -14829,6 +15032,13 @@
         "ciodId":"enhanced-pet-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-pet-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -14927,7 +15137,7 @@
         "ciodId":"enhanced-pet-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -15298,7 +15508,7 @@
         "ciodId":"enhanced-us-volume",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -16397,7 +16607,7 @@
         "ciodId":"intravascular-optical-coherence-tomography-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -16871,6 +17081,13 @@
     },
     {
         "ciodId":"legacy-converted-enhanced-ct-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-ct-image",
         "moduleId":"contrast-bolus",
         "usage":"U",
         "conditionalStatement":null,
@@ -16957,7 +17174,7 @@
         "ciodId":"legacy-converted-enhanced-ct-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -17048,6 +17265,13 @@
         "ciodId":"legacy-converted-enhanced-mr-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-mr-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -17146,7 +17370,7 @@
         "ciodId":"legacy-converted-enhanced-mr-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -17242,6 +17466,13 @@
     },
     {
         "ciodId":"legacy-converted-enhanced-pet-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-pet-image",
         "moduleId":"intervention",
         "usage":"U",
         "conditionalStatement":null,
@@ -17314,7 +17545,7 @@
         "ciodId":"legacy-converted-enhanced-pet-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -17657,7 +17888,7 @@
         "ciodId":"breast-projection-x-ray-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -17776,7 +18007,7 @@
         "ciodId":"parametric-map",
         "moduleId":"microscope-slide-layer-tile-organization",
         "usage":"C",
-        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is present with a value of TILED_FULL. May be present otherwise.",
+        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is present with a Value of TILED_FULL. May be present otherwise.",
         "informationEntity":"Image"
     },
     {
@@ -17888,7 +18119,7 @@
         "ciodId":"parametric-map",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -18098,7 +18329,7 @@
         "ciodId":"wide-field-ophthalmic-photography-stereographic-projection-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -18308,7 +18539,7 @@
         "ciodId":"wide-field-ophthalmic-photography-3d-coordinates-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -18602,7 +18833,7 @@
         "ciodId":"planar-mpr-volumetric-presentation-state",
         "moduleId":"volume-cropping",
         "usage":"C",
-        "conditionalStatement":"Required if Global Crop (0070,120B) or any value of Crop (0070,1204) is YES",
+        "conditionalStatement":"Required if Global Crop (0070,120B) or any Value of Crop (0070,1204) is YES",
         "informationEntity":"Presentation State"
     },
     {
@@ -18770,7 +19001,7 @@
         "ciodId":"volume-rendering-volumetric-presentation-state",
         "moduleId":"volume-cropping",
         "usage":"C",
-        "conditionalStatement":"Required if Global Crop (0070,120B) or any value of Crop (0070,1204) is YES",
+        "conditionalStatement":"Required if Global Crop (0070,120B) or any Value of Crop (0070,1204) is YES",
         "informationEntity":"Presentation State"
     },
     {
@@ -19512,7 +19743,7 @@
         "ciodId":"ophthalmic-optical-coherence-tomography-en-face-image",
         "moduleId":"palette-color-lookup-table",
         "usage":"C",
-        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a value of PALETTE COLOR",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a Value of PALETTE COLOR",
         "informationEntity":"Image"
     },
     {
@@ -19680,7 +19911,7 @@
         "ciodId":"ophthalmic-optical-coherence-tomography-b-scan-volume-analysis",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -21787,7 +22018,7 @@
         "ciodId":"enhanced-rt-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -22417,7 +22648,7 @@
         "ciodId":"photoacoustic-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -22592,7 +22823,7 @@
         "ciodId":"confocal-microscopy-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
     },
     {
@@ -22788,21 +23019,434 @@
         "ciodId":"confocal-microscopy-tiled-pyramidal-image",
         "moduleId":"frame-extraction",
         "usage":"C",
-        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
         "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"segmentation-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"frame-of-reference",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"height-map-segmentation-multi-frame-functional-groups",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"multi-frame-dimension",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"floating-point-image-pixel",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"height-map-segmentation-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"icc-profile",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"common-instance-reference",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"frame-extraction",
+        "usage":"C",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a frame-Level retrieve request",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"general-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"presentation-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"synchronization",
+        "usage":"C",
+        "conditionalStatement":"Required if time synchronization was applied.",
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"presentation-state-identification",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"waveform-presentation-state-relationship",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"structured-waveform-annotation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"textual-waveform-annotation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"displayed-waveform-segment",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"montage-activation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"waveform-presentation-montage",
+        "usage":"C",
+        "conditionalStatement":"Required if Montage Activation Module is present.",
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-presentation-state",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"general-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"presentation-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"synchronization",
+        "usage":"C",
+        "conditionalStatement":"Required if time synchronization was applied.",
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"presentation-state-identification",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"waveform-presentation-state-relationship",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"structured-waveform-annotation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"textual-waveform-annotation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"displayed-waveform-segment",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"montage-activation",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"waveform-presentation-montage",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
+    },
+    {
+        "ciodId":"waveform-acquisition-presentation-state",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Waveform Presentation State"
     },
     {
         "ciodId":"basic-directory",
         "moduleId":"file-set-identification",
         "usage":"M",
         "conditionalStatement":null,
-        "informationEntity":"Basic Directory"
+        "informationEntity":"File-set Identification"
     },
     {
         "ciodId":"basic-directory",
         "moduleId":"directory-information",
         "usage":"U",
         "conditionalStatement":null,
-        "informationEntity":"Basic Directory"
+        "informationEntity":"Directory Information"
     }
 ]

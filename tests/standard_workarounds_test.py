@@ -9,7 +9,7 @@ from dicom_standard.parse_lib import (
     parse_html_file,
 )
 from dicom_standard.parse_relations import table_description
-from dicom_standard.table_utils import get_table_rows_from_ids
+# from dicom_standard.table_utils import get_table_rows_from_ids
 
 
 @pytest.fixture(scope='module')
@@ -105,6 +105,19 @@ def get_table_title_from_id(standard, table_id):
 #     assert row['ciod'] != 'Confocal Microscopy Tiled Pyramidal Image IOD', 'Row now contains full IOD name'
 
 
+# def test_extra_words_in_table_a_89_4_1(part03):
+#     rows = get_table_rows_from_ids(part03, ['table_A.89.4-1'], col_titles=['functional_group_macro'])
+#     macro_name = 'Photoacoustic Reconstruction Algorithm'
+#     row = next(filter(lambda r: macro_name in r['functional_group_macro'], rows))
+#     assert 'Macro Attributes' in row['functional_group_macro'], 'Row no longer contains extra "Macro Attributes"'
+
+
+# def test_miscapitalized_word_in_table_b_5_1(part04):
+#     table = get_table_rows_from_ids(part04, ['table_B.5-1'], ['name', 'id', 'ciod'])
+#     row = next(row for row in table if 'Pseudo-color Softcopy Presentation State'.lower() in row['ciod'].lower())
+#     assert row['ciod'] != 'Pseudo-Color Softcopy Presentation State IOD', 'Row now contains correct capitalization'
+
+
 def test_sect_tid_1004_invalid_url():
     test_url = 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_TID_1004.html#sect_TID_1004'
     status_code = requests.get(test_url).status_code
@@ -129,13 +142,6 @@ def test_missing_file_set_id_module_description(part03):
     assert table_description_text == table_title, 'File-set ID module now has a description paragraph'
 
 
-def test_extra_words_in_table_a_89_4_1(part03):
-    rows = get_table_rows_from_ids(part03, ['table_A.89.4-1'], col_titles=['functional_group_macro'])
-    macro_name = 'Photoacoustic Reconstruction Algorithm'
-    row = next(filter(lambda r: macro_name in r['functional_group_macro'], rows))
-    assert 'Macro Attributes' in row['functional_group_macro'], 'Row no longer contains extra "Macro Attributes"'
-
-
 def test_missing_module_type_in_section_a_90_1_5_description(part03):
     tdiv = find_tdiv_from_id(part03, 'table_A.90.1.5-1')
     description = clean_html(str(tdiv.find_previous('p')))
@@ -154,12 +160,6 @@ def test_missing_module_type_in_section_a_90_2_5_description(part03):
 #     #for attr in RETIREMENT_MISMATCH_ATTRIBUTES:
 #     #    assert table_description_text == table_title, f'{attr} no longer has a retirement value mismatch in tables 6-1 and E.1-1'
 #     assert False
-
-
-def test_miscapitalized_word_in_table_b_5_1(part04):
-    table = get_table_rows_from_ids(part04, ['table_B.5-1'], ['name', 'id', 'ciod'])
-    row = next(row for row in table if 'Pseudo-color Softcopy Presentation State'.lower() in row['ciod'].lower())
-    assert row['ciod'] != 'Pseudo-Color Softcopy Presentation State IOD', 'Row now contains correct capitalization'
 
 
 def test_nonstandard_module_suffix_in_table_c_39_1_1(part03):

@@ -9,12 +9,7 @@ TABLE_IDS = ['table_B.5-1', 'table_I.4-1', 'table_GG.3-1']
 
 
 def generate_ciod_id(name: str) -> str:
-    cleaned_name = name.split('IOD')[0].strip()
-    # Standard workaround: Table B.5-1 has a miscapitalized word in an IOD Specification
-    # https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1
-    if cleaned_name == 'Pseudo-color Softcopy Presentation State':
-        cleaned_name = 'Pseudo-Color Softcopy Presentation State'
-    return cleaned_name
+    return name.split('IOD')[0].strip()
 
 
 def sop_table_to_json(table: List[TableDictType]) -> List[TableDictType]:

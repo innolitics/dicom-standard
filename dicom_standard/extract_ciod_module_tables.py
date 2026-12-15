@@ -25,7 +25,6 @@ from dicom_standard.table_utils import (
 CHAPTER_IDS = ['chapter_A', 'chapter_F']
 TABLE_SUFFIX = re.compile(".*IOD Modules$")
 COLUMN_TITLES_WITH_IE = ['informationEntity', 'module', 'referenceFragment', 'usage']
-COLUMN_TITLES_NO_IE = ['module', 'referenceFragment', 'usage', 'description']
 
 
 def is_valid_ciod_table(table_div: Tag) -> bool:
@@ -33,12 +32,7 @@ def is_valid_ciod_table(table_div: Tag) -> bool:
 
 
 def ciod_table_to_dict(table: StringifiedTableListType) -> List[TableDictType]:
-    # Standard workaround: Table F.3-1 (the only table in section F) has no "Information Entity" column,
-    # so we check for the href in the second column
-    # http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_F.3.html#table_F.3-1
-    sect_f_table = 'href' in table[0][1]
-    column_titles = COLUMN_TITLES_NO_IE if sect_f_table else COLUMN_TITLES_WITH_IE
-    return table_to_dict(table, column_titles)
+    return table_to_dict(table, COLUMN_TITLES_WITH_IE)
 
 
 def get_table_with_metadata(table_with_tdiv: Tuple[List[TableDictType], Tag]) -> MetadataTableType:

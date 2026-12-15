@@ -15,6 +15,14 @@
         "id":"00184000"
     },
     {
+        "name":"Acquisition Context Description",
+        "tag":"(0040,0556)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00400556"
+    },
+    {
         "name":"Acquisition Context Sequence",
         "tag":"(0040,0555)",
         "stdCompIOD":"Y",
@@ -49,7 +57,7 @@
         "id":"00181400"
     },
     {
-        "name":"Acquisition Field Of View Label",
+        "name":"Acquisition Field of View Label",
         "tag":"(0018,11BB)",
         "stdCompIOD":"Y",
         "basicProfile":"D",
@@ -160,6 +168,15 @@
         "rtnPatCharsOpt":"C",
         "cleanDescOpt":"C",
         "id":"00102110"
+    },
+    {
+        "name":"Annotation DateTime",
+        "tag":"(0040,B034)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnLongFullDatesOpt":"K",
+        "rtnLongModifDatesOpt":"C",
+        "id":"0040b034"
     },
     {
         "name":"Annotation Group Description",
@@ -335,6 +352,22 @@
         "rtnLongFullDatesOpt":"K",
         "rtnLongModifDatesOpt":"C",
         "id":"04000310"
+    },
+    {
+        "name":"Channel Derivation Description",
+        "tag":"(003A,020C)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"003a020c"
+    },
+    {
+        "name":"Channel Label",
+        "tag":"(003A,0203)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"003a0203"
     },
     {
         "name":"Clinical Trial Coordinating Center Name",
@@ -968,6 +1001,13 @@
         "id":"300a079a"
     },
     {
+        "name":"Display URI",
+        "tag":"(0040,E012)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"0040e012"
+    },
+    {
         "name":"Distribution Address",
         "tag":"(4008,011A)",
         "stdCompIOD":"N",
@@ -980,6 +1020,14 @@
         "stdCompIOD":"N",
         "basicProfile":"X",
         "id":"40080119"
+    },
+    {
+        "name":"Dose Calculation Model Name",
+        "tag":"(3004,007F)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"3004007f"
     },
     {
         "name":"Dose Reference Description",
@@ -1013,6 +1061,24 @@
         "rtnLongFullDatesOpt":"K",
         "rtnLongModifDatesOpt":"C",
         "id":"00686226"
+    },
+    {
+        "name":"Effective Start DateTime",
+        "tag":"(0040,A034)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnLongFullDatesOpt":"K",
+        "rtnLongModifDatesOpt":"C",
+        "id":"0040a034"
+    },
+    {
+        "name":"Effective Stop DateTime",
+        "tag":"(0040,A035)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnLongFullDatesOpt":"K",
+        "rtnLongModifDatesOpt":"C",
+        "id":"0040a035"
     },
     {
         "name":"Encapsulated Document",
@@ -1091,10 +1157,26 @@
     {
         "name":"Ethnic Group",
         "tag":"(0010,2160)",
-        "stdCompIOD":"Y",
+        "stdCompIOD":"N",
         "basicProfile":"X",
         "rtnPatCharsOpt":"K",
         "id":"00102160"
+    },
+    {
+        "name":"Ethnic Group Code Sequence",
+        "tag":"(0010,2161)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00102161"
+    },
+    {
+        "name":"Ethnic Groups",
+        "tag":"(0010,2162)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00102162"
     },
     {
         "name":"Exclusion Start DateTime",
@@ -1269,6 +1351,28 @@
         "basicProfile":"X",
         "rtnDevIdOpt":"K",
         "id":"00181008"
+    },
+    {
+        "name":"Gender Identity Code Sequence",
+        "tag":"(0010,0044)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100044"
+    },
+    {
+        "name":"Gender Identity Comment",
+        "tag":"(0010,0045)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00100045"
+    },
+    {
+        "name":"Gender Identity Sequence",
+        "tag":"(0010,0041)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100041"
     },
     {
         "name":"Generator ID",
@@ -1513,6 +1617,22 @@
         "rtnLongFullDatesOpt":"K",
         "rtnLongModifDatesOpt":"C",
         "id":"0072000a"
+    },
+    {
+        "name":"Hardcopy Creation Device ID",
+        "tag":"(0018,1011)",
+        "stdCompIOD":"N",
+        "basicProfile":"X",
+        "rtnDevIdOpt":"K",
+        "id":"00181011"
+    },
+    {
+        "name":"Histological Diagnoses Code Sequence",
+        "tag":"(0008,1304)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00081304"
     },
     {
         "name":"HL7 Document Effective Time",
@@ -2181,6 +2301,22 @@
         "id":"04000563"
     },
     {
+        "name":"Montage Channel Label",
+        "tag":"(0040,B03F)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"0040b03f"
+    },
+    {
+        "name":"Montage Name",
+        "tag":"(0040,B03B)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"0040b03b"
+    },
+    {
         "name":"Most Recent Treatment Date",
         "tag":"(3008,0056)",
         "stdCompIOD":"Y",
@@ -2196,6 +2332,14 @@
         "basicProfile":"X",
         "cleanDescOpt":"C",
         "id":"0018937b"
+    },
+    {
+        "name":"Multiplex Group Label",
+        "tag":"(003A,0020)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"003a0020"
     },
     {
         "name":"Multiplex Group UID",
@@ -2218,6 +2362,20 @@
         "stdCompIOD":"N",
         "basicProfile":"X",
         "id":"00401010"
+    },
+    {
+        "name":"Name to Use",
+        "tag":"(0010,0012)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100012"
+    },
+    {
+        "name":"Name to Use Comment",
+        "tag":"(0010,0013)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100013"
     },
     {
         "name":"Network ID",
@@ -2805,6 +2963,13 @@
         "id":"0040a123"
     },
     {
+        "name":"Person Names to Use Sequence",
+        "tag":"(0010,0011)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100011"
+    },
+    {
         "name":"Physician(s) of Record",
         "tag":"(0008,1048)",
         "stdCompIOD":"Y",
@@ -2938,6 +3103,22 @@
         "id":"00701102"
     },
     {
+        "name":"Primary Diagnosis Code Sequence",
+        "tag":"(0008,1302)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00081302"
+    },
+    {
+        "name":"Principal Diagnosis Code Sequence",
+        "tag":"(0008,1301)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00081301"
+    },
+    {
         "name":"Prior Treatment Dose Description",
         "tag":"(3010,0061)",
         "stdCompIOD":"Y",
@@ -2970,6 +3151,21 @@
         "rtnLongFullDatesOpt":"K",
         "rtnLongModifDatesOpt":"C",
         "id":"0044000b"
+    },
+    {
+        "name":"Pronoun Code Sequence",
+        "tag":"(0010,0015)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100015"
+    },
+    {
+        "name":"Pronoun Comment",
+        "tag":"(0010,0016)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00100016"
     },
     {
         "name":"Protocol Name",
@@ -3432,8 +3628,9 @@
     {
         "name":"Requesting Service",
         "tag":"(0032,1033)",
-        "stdCompIOD":"N",
+        "stdCompIOD":"Y",
         "basicProfile":"X",
+        "cleanDescOpt":"C",
         "id":"00321033"
     },
     {
@@ -3966,6 +4163,31 @@
         "id":"00321011"
     },
     {
+        "name":"Secondary Capture Device ID",
+        "tag":"(0018,1010)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnDevIdOpt":"K",
+        "id":"00181010"
+    },
+    {
+        "name":"Secondary Diagnoses Code Sequence",
+        "tag":"(0008,1303)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "cleanDescOpt":"C",
+        "id":"00081303"
+    },
+    {
+        "name":"Segment Definition DateTime",
+        "tag":"(0040,B036)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnLongFullDatesOpt":"K",
+        "rtnLongModifDatesOpt":"C",
+        "id":"0040b036"
+    },
+    {
         "name":"Selector AE Value",
         "tag":"(0072,005E)",
         "stdCompIOD":"Y",
@@ -4132,6 +4354,39 @@
         "basicProfile":"X",
         "cleanDescOpt":"C",
         "id":"300a01b2"
+    },
+    {
+        "name":"Sex Parameters for Clinical Use Category Code Sequence",
+        "tag":"(0010,0046)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00100046"
+    },
+    {
+        "name":"Sex Parameters for Clinical Use Category Comment",
+        "tag":"(0010,0042)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"C",
+        "cleanDescOpt":"C",
+        "id":"00100042"
+    },
+    {
+        "name":"Sex Parameters for Clinical Use Category Reference",
+        "tag":"(0010,0047)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00100047"
+    },
+    {
+        "name":"Sex Parameters for Clinical Use Category Sequence",
+        "tag":"(0010,0043)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00100043"
     },
     {
         "name":"Shielding Device Description",
@@ -4539,6 +4794,14 @@
         "id":"00200200"
     },
     {
+        "name":"Table Top Position Alignment UID",
+        "tag":"(300A,0054)",
+        "stdCompIOD":"Y",
+        "basicProfile":"U",
+        "rtnUIDsOpt":"K",
+        "id":"300a0054"
+    },
+    {
         "name":"Target UID",
         "tag":"(0018,2042)",
         "stdCompIOD":"Y",
@@ -4600,6 +4863,13 @@
         "stdCompIOD":"N",
         "basicProfile":"X",
         "id":"20300020"
+    },
+    {
+        "name":"Third Person Pronouns Sequence",
+        "tag":"(0010,0014)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "id":"00100014"
     },
     {
         "name":"Time",
@@ -4834,6 +5104,14 @@
         "id":"0040a124"
     },
     {
+        "name":"Unformatted Text Value",
+        "tag":"(0070,0006)",
+        "stdCompIOD":"Y",
+        "basicProfile":"D",
+        "cleanDescOpt":"C",
+        "id":"00700006"
+    },
+    {
         "name":"Unique Device Identifier",
         "tag":"(0018,1009)",
         "stdCompIOD":"Y",
@@ -4915,6 +5193,14 @@
         "basicProfile":"X",
         "cleanDescOpt":"C",
         "id":"00384000"
+    },
+    {
+        "name":"Waveform Annotation Sequence",
+        "tag":"(0040,B020)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X/D",
+        "cleanStructContOpt":"C",
+        "id":"0040b020"
     },
     {
         "name":"Waveform Filter Description",

@@ -339,7 +339,7 @@
         "ciodId":"enhanced-mr-image",
         "macroId":"mr-diffusion",
         "usage":"C",
-        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image Frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
+        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
         "moduleType":"Multi-frame"
     },
     {
@@ -514,7 +514,7 @@
         "ciodId":"mr-spectroscopy",
         "macroId":"mr-diffusion",
         "usage":"C",
-        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image Frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
+        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
         "moduleType":"Multi-frame"
     },
     {
@@ -729,7 +729,21 @@
     },
     {
         "ciodId":"enhanced-ct-image",
+        "macroId":"metal-artifact-reduction",
+        "usage":"U",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"enhanced-ct-image",
         "macroId":"temporal-position",
+        "usage":"U",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"enhanced-ct-image",
+        "macroId":"rt-cone-beam-imaging",
         "usage":"U",
         "conditionalStatement":null,
         "moduleType":"Multi-frame"
@@ -1102,35 +1116,35 @@
         "ciodId":"segmentation",
         "macroId":"pixel-measures",
         "usage":"C",
-        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the Frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the Frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
+        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"segmentation",
         "macroId":"plane-position-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the Frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the Frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
+        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"segmentation",
         "macroId":"plane-orientation-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the Frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the Frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
+        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the frame of Reference is defined in the patient-relative Reference Coordinate System. May be present otherwise if the frame of Reference is defined in the patient-relative Reference Coordinate System. See Section\u00a0A.51.5.1",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"segmentation",
         "macroId":"plane-position-slide",
         "usage":"C",
-        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the Frame of Reference is defined in the Slide Coordinate System and Dimension Organization Type (0020,9311) is not TILED_FULL. May be present otherwise if the Frame of Reference is defined in the Slide Coordinate System. See Section\u00a0A.51.5.1.",
+        "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is not present and the frame of Reference is defined in the Slide Coordinate System and Dimension Organization Type (0020,9311) is not TILED_FULL. May be present otherwise if the frame of Reference is defined in the Slide Coordinate System. See Section\u00a0A.51.5.1.",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"segmentation",
         "macroId":"derivation-image",
         "usage":"C",
-        "conditionalStatement":"Required if Pixel Measures (C.7.6.16.2.1) or either Plane Position (Patient) (C.7.6.16.2.3) or Plane Orientation (Patient) (C.7.6.16.2.4) (if the Frame of Reference is defined in the patient-relative Reference Coordinate System), or Plane Position (Slide) (C.8.12.6.1) (if the Frame of Reference is defined in the Slide Coordinate System) Functional Groups are not present. May be present otherwise. See Section\u00a0A.51.5.1",
+        "conditionalStatement":"Required if Pixel Measures (C.7.6.16.2.1) or either Plane Position (Patient) (C.7.6.16.2.3) or Plane Orientation (Patient) (C.7.6.16.2.4) (if the frame of Reference is defined in the patient-relative Reference Coordinate System), or Plane Position (Slide) (C.8.12.6.1) (if the frame of Reference is defined in the Slide Coordinate System) Functional Groups are not present. May be present otherwise. See Section\u00a0A.51.5.1",
         "moduleType":"Multi-frame"
     },
     {
@@ -1144,7 +1158,7 @@
         "ciodId":"segmentation",
         "macroId":"segmentation",
         "usage":"C",
-        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is not TILED_FULL",
+        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is not TILED_FULL and Segmentation Type (0062,0001) is not LABELMAP.",
         "moduleType":"Multi-frame"
     },
     {
@@ -1201,6 +1215,13 @@
         "macroId":"cardiac-synchronization",
         "usage":"C",
         "conditionalStatement":"Required if Cardiac Synchronization Technique (0018,9037) equals other than NONE. May be present otherwise.",
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"ophthalmic-tomography-image",
+        "macroId":"frame-voi-lut-with-lut",
+        "usage":"U",
+        "conditionalStatement":null,
         "moduleType":"Multi-frame"
     },
     {
@@ -1655,14 +1676,14 @@
         "ciodId":"enhanced-us-volume",
         "macroId":"plane-position-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
+        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a Value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"enhanced-us-volume",
         "macroId":"plane-orientation-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
+        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a Value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
         "moduleType":"Multi-frame"
     },
     {
@@ -1886,7 +1907,7 @@
         "ciodId":"legacy-converted-enhanced-ct-image",
         "macroId":"frame-anatomy",
         "usage":"C",
-        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
+        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a Value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2012,7 +2033,7 @@
         "ciodId":"legacy-converted-enhanced-mr-image",
         "macroId":"frame-anatomy",
         "usage":"C",
-        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
+        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a Value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2138,7 +2159,7 @@
         "ciodId":"legacy-converted-enhanced-pet-image",
         "macroId":"frame-anatomy",
         "usage":"C",
-        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
+        "conditionalStatement":"Required if Body Part Examined (0018,0015) is present and contains a Value defined in Annex L \u201cCorrespondence of Anatomic Region Codes and Body Part Examined Defined Terms\u201d in PS3.16, or Anatomic Region Sequence (0008,2218) was present in any of the Classic Images that were converted.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2383,21 +2404,21 @@
         "ciodId":"parametric-map",
         "macroId":"plane-position-patient",
         "usage":"C",
-        "conditionalStatement":"\u2013 Required if the Frame of Reference is defined in the patient-relative Reference Coordinate System.",
+        "conditionalStatement":"\u2013 Required if the frame of Reference is defined in the patient-relative Reference Coordinate System.",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"parametric-map",
         "macroId":"plane-orientation-patient",
         "usage":"C",
-        "conditionalStatement":"\u2013 Required if the Frame of Reference is defined in the patient-relative Reference Coordinate System.",
+        "conditionalStatement":"\u2013 Required if the frame of Reference is defined in the patient-relative Reference Coordinate System.",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"parametric-map",
         "macroId":"plane-position-slide",
         "usage":"C",
-        "conditionalStatement":"Required if the Frame of Reference is defined in the Slide Coordinate System and Dimension Organization Type (0020,9311) is not TILED_FULL. May be present otherwise if the Frame of Reference is defined in the Slide Coordinate System.",
+        "conditionalStatement":"Required if the frame of Reference is defined in the Slide Coordinate System and Dimension Organization Type (0020,9311) is not TILED_FULL. May be present otherwise if the frame of Reference is defined in the Slide Coordinate System.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2656,7 +2677,7 @@
         "ciodId":"enhanced-rt-image",
         "macroId":"rt-beam-limiting-device-opening-sequence",
         "usage":"C",
-        "conditionalStatement":"Required if all Frames or the current Frame were acquired using a Beam Limiting Device.",
+        "conditionalStatement":"Required if all frames or the current frame were acquired using a Beam Limiting Device.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2768,7 +2789,7 @@
         "ciodId":"enhanced-continuous-rt-image",
         "macroId":"rt-beam-limiting-device-opening-sequence",
         "usage":"C",
-        "conditionalStatement":"Required if all Frames or the current Frame was acquired using a Beam Limiting Device.",
+        "conditionalStatement":"Required if all frames or the current frame was acquired using a Beam Limiting Device.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2803,14 +2824,14 @@
         "ciodId":"photoacoustic-image",
         "macroId":"plane-position-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
+        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a Value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
         "moduleType":"Multi-frame"
     },
     {
         "ciodId":"photoacoustic-image",
         "macroId":"plane-orientation-patient",
         "usage":"C",
-        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
+        "conditionalStatement":"Required if Ultrasound Acquisition Geometry (0020,9307) has a Value of PATIENT. May be present otherwise. See Section\u00a0A.59.4.1.2.",
         "moduleType":"Multi-frame"
     },
     {
@@ -2957,7 +2978,7 @@
         "ciodId":"confocal-microscopy-image",
         "macroId":"plane-position-slide",
         "usage":"C",
-        "conditionalStatement":"Required if the Frame of Reference is defined in the Slide Coordinate System.",
+        "conditionalStatement":"Required if the frame of Reference is defined in the Slide Coordinate System.",
         "moduleType":"Multi-frame"
     },
     {
@@ -3027,7 +3048,7 @@
         "ciodId":"confocal-microscopy-tiled-pyramidal-image",
         "macroId":"plane-position-slide",
         "usage":"C",
-        "conditionalStatement":"Required if the Frame of Reference is defined in the Slide Coordinate System.",
+        "conditionalStatement":"Required if the frame of Reference is defined in the Slide Coordinate System.",
         "moduleType":"Multi-frame"
     },
     {
@@ -3040,6 +3061,62 @@
     {
         "ciodId":"confocal-microscopy-tiled-pyramidal-image",
         "macroId":"frame-anatomy",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"pixel-measures",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"frame-content",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"plane-position-patient",
+        "usage":"C",
+        "conditionalStatement":"Required if Value of Rows is greater than 1, may be present otherwise",
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"plane-orientation-patient",
+        "usage":"C",
+        "conditionalStatement":"Required if Value of Rows is greater than 1, may be present otherwise",
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"referenced-image",
+        "usage":"U",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"derivation-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"real-world-value-mapping",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"segmentation",
         "usage":"M",
         "conditionalStatement":null,
         "moduleType":"Multi-frame"
@@ -3195,7 +3272,7 @@
         "ciodId":"enhanced-mr-color-image",
         "macroId":"mr-diffusion",
         "usage":"C",
-        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image Frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
+        "conditionalStatement":"Required if Acquisition Contrast (0008,9209) in any MR Image frame Type Functional Group in the SOP Instance equals DIFFUSION and Image Type (0008,0008) Value 1 is ORIGINAL or MIXED. May be present otherwise.",
         "moduleType":"Multi-frame"
     },
     {
